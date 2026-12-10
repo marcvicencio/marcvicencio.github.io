@@ -220,7 +220,17 @@
   .fstatus.ok{color:var(--green)}.fstatus.err{color:#b42323}
   .vcard video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000}
   .vcard .v.playing .play{display:none}
-  .about-photo{border-radius:6px;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;width:100%}
+  .collage{position:relative;padding:0 0 60px 0}
+  .collage .main{border-radius:6px;aspect-ratio:4/5;object-fit:cover;object-position:center 40%;width:82%}
+  .collage .side{position:absolute;right:0;bottom:0;width:44%;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;border-radius:6px;border:6px solid #fff;box-shadow:0 20px 40px rgba(15,42,74,.25)}
+  .collage .pin{position:absolute;left:16px;bottom:76px;background:var(--navy);color:#fff;font-weight:700;font-size:.85rem;padding:8px 14px;border-radius:3px}
+  .collage .pin b{color:var(--orange)}
+  .profiles{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .profiles a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:3px;padding:9px 14px;font-weight:700;font-size:.9rem;background:#fff}
+  .profiles a:hover{border-color:var(--orange)}
+  .profiles a i{font-style:normal;color:var(--orange-ink)}
+  .work-types{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:26px;font-weight:600;color:var(--ink-2)}
+  .work-types span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px;color:var(--ink);font-weight:700;font-size:.9rem}
   @media (max-width:1060px){
     .nav.open .menu{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:var(--navy);padding:8px 24px 18px;border-bottom:1px solid rgba(255,255,255,.1)}
     .nav.open .menu a{display:block;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08)}
@@ -284,7 +294,7 @@
   <section class="dark hero">
     <div class="wrap hero-grid">
       <div style="padding-bottom:72px">
-        <div class="status"><i></i>Available for new clients</div>
+        <div class="status"><i></i>Available · Part-time, full-time or project-based</div>
         <h1>More calls. Less <span>wasted</span> ad spend.</h1>
         <p>I'm Marc, a certified Google Ads specialist. I manage Search and Performance Max campaigns for home services, real estate, charters and law firms, and I show you exactly where every dollar goes.</p>
         <div class="cta">
@@ -383,7 +393,7 @@
     <div class="wrap">
       <span class="eyebrow"><span class="bars"><i></i><i></i><i></i></span>Services</span>
       <h2>Ways we can work together</h2>
-      <p class="lead">Every account is different, so I quote after the free audit, once I know what your account actually needs.</p>
+      <p class="lead">Every account is different, so we talk about pricing on a call, once I know what your account actually needs.</p>
       <div class="plans">
         <div class="plan">
           <h3>Account Audit</h3>
@@ -394,19 +404,20 @@
         </div>
         <div class="plan main">
           <h3>Ongoing Management</h3>
-          <div class="price"><small>Quoted after your audit</small></div>
+          <div class="price"><small>Pricing discussed on our call</small></div>
           <p class="d">For businesses already running ads that want better results.</p>
           <ul><li>Search &amp; Performance Max</li><li>Daily monitoring &amp; bid changes</li><li>Search terms &amp; negative keywords</li><li>Budget pacing</li><li>Clear, honest reporting</li></ul>
           <a href="#contact" class="btn btn-o">Get Started</a>
         </div>
         <div class="plan">
           <h3>Setup &amp; Tracking</h3>
-          <div class="price"><small>Quoted after your audit</small></div>
+          <div class="price"><small>Pricing discussed on our call</small></div>
           <p class="d">A clean campaign build with tracking you can trust.</p>
           <ul><li>Keyword &amp; competitor research</li><li>Campaign structure &amp; ads</li><li>GA4 + Google Tag Manager</li><li>Call, form &amp; booking tracking</li><li>Landing page recommendations</li></ul>
           <a href="#contact" class="btn btn-navy">Ask About Setup</a>
         </div>
       </div>
+      <div class="work-types">Open to: <span>Part-time</span><span>Full-time</span><span>Project-based</span></div>
     </div>
   </section>
 
@@ -422,6 +433,7 @@
         <h2>Hear it from a client</h2>
         <p class="lead" style="margin-bottom:24px">Real clients, in their own words, on what it's like working with me.</p>
         <div class="who"><i>A</i><div><b>Avi</b><span>TriskLiving Apartments · New Jersey</span></div></div>
+        <div class="elsewhere">See my profiles: <a href="https://www.upwork.com/freelancers/marcismaelv" target="_blank" rel="noopener">Upwork</a><a href="https://www.linkedin.com/in/marc-ismael-vicencio-30a079366" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.onlinejobs.ph/jobseekers/info/1940837" target="_blank" rel="noopener">OnlineJobs.ph</a></div>
       </div>
     </div>
   </section>
@@ -429,18 +441,24 @@
   <!-- ABOUT -->
   <section id="about">
     <div class="wrap about">
-      <img class="about-photo" src="marc.jpg" alt="Marc Ismael Vicencio" width="1086" height="1357" loading="lazy" decoding="async">
+      <div class="collage">
+        <img class="main" src="marc-cafe.jpg" alt="Marc Vicencio smiling at a cafe" width="1000" height="1198" loading="lazy" decoding="async">
+        <img class="side" src="marc-outdoors.jpg" alt="Marc Vicencio at a mountain viewpoint in the Philippines" width="1000" height="1408" loading="lazy" decoding="async">
+        <span class="pin">Based in the <b>Philippines</b></span>
+      </div>
       <div>
         <span class="eyebrow"><span class="bars"><i></i><i></i><i></i></span>About Marc</span>
         <h2>The person behind your ads</h2>
         <p>I'm a Google Ads specialist from the Philippines. I'm a Senior Digital Marketing Specialist at Saltwater Agency, managing up to 60+ accounts for water-based and service businesses.</p>
         <p>Before ads, I led a team of 18 at Asurion, where everything was measured. That habit stuck: I check the numbers every day and explain them in plain English.</p>
+        <p>I work US Eastern (EST) hours with 2–4 hours of live overlap, and I'm open to part-time, full-time or project-based work.</p>
         <div class="facts">
-          <div><b>Philippines</b>Based in</div>
-          <div><b>Worldwide</b>Clients served</div>
+          <div><b>EST hours</b>2–4h live overlap</div>
+          <div><b>Flexible</b>Part-time, full-time, project</div>
           <div><b>English</b>Calls, chat &amp; email</div>
         </div>
         <div class="chips"><span>Google Ads</span><span>Ads Editor</span><span>GA4</span><span>Tag Manager</span><span>Keyword Planner</span><span>SpyFu</span><span>Google Trends</span><span>Claude</span><span>ChatGPT</span></div>
+        <div class="profiles"><a href="https://www.upwork.com/freelancers/marcismaelv" target="_blank" rel="noopener"><i>↗</i>Upwork</a><a href="https://www.linkedin.com/in/marc-ismael-vicencio-30a079366" target="_blank" rel="noopener"><i>↗</i>LinkedIn</a><a href="https://www.onlinejobs.ph/jobseekers/info/1940837" target="_blank" rel="noopener"><i>↗</i>OnlineJobs.ph</a></div>
       </div>
     </div>
   </section>
@@ -451,10 +469,12 @@
       <span class="eyebrow"><span class="bars"><i></i><i></i><i></i></span>FAQ</span>
       <h2>Questions clients ask first</h2>
       <div class="faq">
-        <details open><summary>How much should I spend on ads?</summary><p>It depends on your market and service area. In the audit I'll give you a realistic starting budget based on what your competitors are bidding.</p></details>
+        <details open><summary>How much do you charge?</summary><p>It depends on the account and the type of work, so I share pricing on a call after I understand your goals. The audit is always free.</p></details>
+        <details><summary>How much should I spend on ads?</summary><p>It depends on your market and service area. In the audit I'll give you a realistic starting budget based on what your competitors are bidding.</p></details>
         <details><summary>Do I need to give you my password?</summary><p>No. You invite me to your Google Ads account by email, and you can remove my access at any time.</p></details>
         <details><summary>How soon will I see results?</summary><p>Quick fixes like tracking and wasted spend can help right away. Steady, reliable results take some weeks of data, and I'll give you a realistic timeline for your account after the audit.</p></details>
-        <details><summary>You're in the Philippines. Is that a problem?</summary><p>Not at all. I work with clients abroad every day, usually reply within 24 hours and we can find a call time that works for you.</p></details>
+        <details><summary>You're in the Philippines. Is that a problem?</summary><p>Not at all. I work US Eastern (EST) hours with 2–4 hours of live overlap, so we can talk during your business day. I usually reply within 24 hours.</p></details>
+        <details><summary>Can I hire you part-time or full-time?</summary><p>Yes. I'm open to part-time, full-time or project-based work, for businesses and agencies. We can talk through what fits on a call.</p></details>
         <details><summary>Do you work with agencies?</summary><p>Yes. I can manage or audit Google Ads accounts for agencies that need a reliable specialist.</p></details>
       </div>
     </div>
@@ -475,7 +495,8 @@
         <div class="details">
           <div><span>WhatsApp</span><a data-wa href="https://wa.me/639055729028" target="_blank" rel="noopener">+63 905 572 9028</a></div>
           <div><span>Email</span><a href="mailto:marcismael.vicencio@outlook.com">marcismael.vicencio<wbr>@outlook.com</a></div>
-          <div><span>Based in</span>Philippines · Clients worldwide</div>
+          <div><span>Hours</span>US Eastern (EST), 2–4h live overlap</div>
+          <div><span>Profiles</span><span style="all:unset"><a href="https://www.upwork.com/freelancers/marcismaelv" target="_blank" rel="noopener">Upwork</a> · <a href="https://www.linkedin.com/in/marc-ismael-vicencio-30a079366" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.onlinejobs.ph/jobseekers/info/1940837" target="_blank" rel="noopener">OnlineJobs.ph</a></span></div>
         </div>
       </div>
       <form id="contact-form" novalidate>
@@ -506,7 +527,7 @@
       <div><span class="badge"><img src="logo-mark.png" alt="MV logo" width="480" height="228"></span><p>Google Ads management for local service businesses. Based in the Philippines, working with clients worldwide.</p></div>
       <div><h4>Services</h4><a href="#audit">Free Audit</a><a href="#services">Ongoing Management</a><a href="#services">Setup &amp; Tracking</a></div>
       <div><h4>More</h4><a href="#results">Results</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></div>
-      <div><h4>Contact</h4><a data-wa href="https://wa.me/639055729028" target="_blank" rel="noopener">WhatsApp +63 905 572 9028</a><a href="mailto:marcismael.vicencio@outlook.com">marcismael.vicencio@outlook.com</a></div>
+      <div><h4>Contact</h4><a data-wa href="https://wa.me/639055729028" target="_blank" rel="noopener">WhatsApp +63 905 572 9028</a><a href="mailto:marcismael.vicencio@outlook.com">marcismael.vicencio@outlook.com</a><a href="https://www.upwork.com/freelancers/marcismaelv" target="_blank" rel="noopener">Upwork</a><a href="https://www.linkedin.com/in/marc-ismael-vicencio-30a079366" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.onlinejobs.ph/jobseekers/info/1940837" target="_blank" rel="noopener">OnlineJobs.ph</a></div>
     </div>
     <div class="fbottom"><span>&copy; <span id="year">2026</span> Marc Ismael Vicencio. All rights reserved.</span><span>Google Ads Search Certified 2025–2026</span></div>
   </div>
