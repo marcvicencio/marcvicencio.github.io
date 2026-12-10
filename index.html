@@ -279,6 +279,15 @@
   .profiles a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:3px;padding:9px 14px;font-weight:700;font-size:.9rem;background:#fff}
   .profiles a:hover{border-color:var(--orange)}
   .profiles a i{font-style:normal;color:var(--orange-ink)}
+  .how-work{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+  .how-work div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:6px;padding:16px 18px}
+  .how-work span{display:block;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:4px}
+  .how-work b{font-size:1rem}
+  .tools-line{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px}
+  .tools-line .tl{font-weight:700;color:var(--ink-2);font-size:.92rem}
+  .tools-line .chips{margin-top:0}
+  .tools-line .chips span{background:#fff}
+  @media (max-width:900px){.how-work{grid-template-columns:1fr}}
   .work-types{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:26px;font-weight:600;color:var(--ink-2)}
   .work-types span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px;color:var(--ink);font-weight:700;font-size:.9rem}
   @media (max-width:1060px){
@@ -514,7 +523,12 @@
           <a href="#contact" data-service="SEO / website optimization suggestions" class="btn btn-navy">Ask About SEO</a>
         </div>
       </div>
-      <div class="work-types">Open to: <span>Part-time</span><span>Full-time</span><span>Project-based</span></div>
+      <div class="how-work">
+        <div><span>Work type</span><b>Part-time, full-time or project-based</b></div>
+        <div><span>Hours</span><b>US Eastern (EST), 2–4h live overlap</b></div>
+        <div><span>Communication</span><b>English on calls, chat &amp; email</b></div>
+      </div>
+      <div class="tools-line"><span class="tl">Tools I use</span><div class="chips"><span>Google Ads</span><span>Ads Editor</span><span>GA4</span><span>Tag Manager</span><span>Keyword Planner</span><span>SpyFu</span><span>Google Trends</span><span>Claude</span><span>ChatGPT</span></div></div>
     </div>
   </section>
 
@@ -562,15 +576,7 @@
         <div class="personal">
           <h3 class="sub" style="margin-top:0">Outside of work</h3>
           <p>I'm the second child in my family, and I'm working hard to build a successful life, not just for myself but for the people I love. On my days off, I'm usually traveling or relaxing at a coffee shop, which is where the photos here were taken.</p>
-          <p>I work US Eastern (EST) hours with 2–4 hours of live overlap, and I'm open to part-time, full-time or project-based work.</p>
         </div>
-        <div class="facts">
-          <div><b>EST hours</b>2–4h live overlap</div>
-          <div><b>Flexible</b>Part-time, full-time, project</div>
-          <div><b>English</b>Calls, chat &amp; email</div>
-        </div>
-        <div class="chips"><span>Google Ads</span><span>Ads Editor</span><span>GA4</span><span>Tag Manager</span><span>Keyword Planner</span><span>SpyFu</span><span>Google Trends</span><span>Claude</span><span>ChatGPT</span></div>
-        <div class="profiles"><a href="https://www.upwork.com/freelancers/marcismaelv" target="_blank" rel="noopener"><i>↗</i>Upwork</a><a href="https://www.linkedin.com/in/marc-ismael-vicencio-30a079366" target="_blank" rel="noopener"><i>↗</i>LinkedIn</a><a href="https://www.onlinejobs.ph/jobseekers/info/1940837" target="_blank" rel="noopener"><i>↗</i>OnlineJobs.ph</a></div>
       </div>
     </div>
   </section>
