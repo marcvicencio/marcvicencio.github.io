@@ -217,6 +217,17 @@
   .fbottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;font-size:.85rem}
 
   .mbar{display:none}
+  /* About: leadership story */
+  .about-grid-top{align-items:start}
+  @media (min-width:901px){.about-grid-top .collage{position:sticky;top:110px}}
+  .about h3.sub{font-size:1.5rem;margin:30px 0 10px}
+  .values{list-style:none;display:grid;gap:14px;margin:22px 0 6px}
+  .values li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:var(--light);border-left:4px solid var(--orange);border-radius:4px;padding:16px 18px}
+  .values .ic{width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--orange);display:grid;place-items:center}
+  .values .ic svg{width:22px;height:22px}
+  .values b{display:block;font-size:1.05rem;color:var(--ink)}
+  .values span{color:var(--ink-2);font-size:.97rem}
+  .personal{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
   /* Dashboard proof */
   .dash-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin:64px 0 20px}
   .dash-head h3{font-size:2rem}
@@ -521,7 +532,7 @@
 
   <!-- ABOUT -->
   <section id="about">
-    <div class="wrap about">
+    <div class="wrap about about-grid-top">
       <div class="collage">
         <img class="main" src="marc-cafe.jpg" alt="Marc Vicencio smiling at a cafe" width="1000" height="1198" loading="lazy" decoding="async">
         <img class="side" src="marc-outdoors.jpg" alt="Marc Vicencio at a mountain viewpoint in the Philippines" width="1000" height="1408" loading="lazy" decoding="async">
@@ -530,9 +541,24 @@
       <div>
         <span class="eyebrow"><span class="bars"><i></i><i></i><i></i></span>About Marc</span>
         <h2>The person behind your ads</h2>
-        <p>I'm a Google Ads specialist from the Philippines. I'm a Senior Digital Marketing Specialist at Saltwater Agency, managing up to 60+ accounts for service-based businesses.</p>
-        <p>Before ads, I led a team of 18 at Asurion, where everything was measured. That habit stuck: I check the numbers every day and explain them in plain English.</p>
-        <p>I work US Eastern (EST) hours with 2–4 hours of live overlap, and I'm open to part-time, full-time or project-based work.</p>
+        <p>I'm Marc, a 26-year-old Google Ads specialist from the Philippines. Today I'm a Senior Digital Marketing Specialist at Saltwater Agency, managing up to 60+ accounts for service-based businesses.</p>
+
+        <h3 class="sub">Where I learned to lead</h3>
+        <p>Before ads, I was a Team Leader at Asurion, responsible for 18 support experts. We had daily, weekly and monthly targets, and when the team fell short, that was on me. So I dug into the numbers (handle time, customer satisfaction and sales) to find out why, ran daily huddles, coached people one on one and gave honest feedback so everyone knew exactly where they stood.</p>
+        <p>Leading people taught me that results come from owning the outcome, not from making excuses. I bring that same mindset to every account I manage.</p>
+
+        <h3 class="sub">What that means for you</h3>
+        <ul class="values">
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b>Full accountability</b><span>Your account is my responsibility. If something isn't working, you'll hear it from me first, with the reason and the fix.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><div><b>Real effort, every day</b><span>I treat your budget like my own money and check the numbers daily, not once a month.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><b>Clear and concise</b><span>Short updates in plain English. You always know what we spent, what came in and what's next.</span></div></li>
+        </ul>
+
+        <div class="personal">
+          <h3 class="sub" style="margin-top:0">Outside of work</h3>
+          <p>I'm the second child in my family, and I'm working hard to build a successful life, not just for myself but for the people I love. On my days off, I'm usually traveling or relaxing at a coffee shop, which is where the photos here were taken.</p>
+          <p>I work US Eastern (EST) hours with 2–4 hours of live overlap, and I'm open to part-time, full-time or project-based work.</p>
+        </div>
         <div class="facts">
           <div><b>EST hours</b>2–4h live overlap</div>
           <div><b>Flexible</b>Part-time, full-time, project</div>
