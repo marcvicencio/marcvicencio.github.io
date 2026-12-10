@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Marc Vicencio | Google Ads Specialist (PREVIEW v2)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  :root{
+    --navy:#0f2a4a;      /* main background, header, hero */
+    --navy-2:#0a1f38;    /* footer, deeper panels */
+    --red:#c8242f;       /* buttons, numbers */
+    --red-dark:#a81c26;
+    --gold:#e3b23c;      /* small labels above headings */
+    --light:#f3f6fa;     /* light sections */
+    --ink:#0f2a4a;       /* text on light */
+    --ink-2:#4a5a70;
+    --line:#dde4ee;
+    --head:'Barlow Condensed',Impact,sans-serif;
+    --body:'Barlow',system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:400 17px/1.6 var(--body);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:var(--head);font-weight:800;text-transform:uppercase;line-height:1;letter-spacing:.005em}
+  h2{font-size:clamp(2.2rem,4.4vw,3.2rem);margin-bottom:14px}
+  .eyebrow{display:block;font-weight:700;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+  .dark .eyebrow{color:var(--gold)}
+  section{padding:96px 0}
+  .dark{background:var(--navy);color:#fff}
+  .light{background:var(--light)}
+  .lead{font-size:1.1rem;max-width:620px;color:var(--ink-2)}
+  .dark .lead{color:#d6deea}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 1rem var(--body);letter-spacing:.08em;text-transform:uppercase;padding:18px 34px;border-radius:3px;border:2px solid transparent;cursor:pointer;transition:background .15s,color .15s;white-space:nowrap}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{background:var(--red-dark)}
+  .btn-line{border-color:#fff;color:#fff}
+  .btn-line:hover{background:#fff;color:var(--navy)}
+
+  .ph{background:linear-gradient(135deg,#1d3d63,#2c5585);display:flex;align-items:flex-end;color:#c9d6e8;font-size:.8rem;line-height:1.4;padding:16px}
+  .ph b{display:block;color:#fff;font-size:.9rem}
+  .fill{background:#fff1c9;color:#5a4300;padding:0 4px;border-radius:2px}
+
+  /* Header */
+  header{background:var(--navy);position:sticky;top:0;z-index:30;border-bottom:1px solid rgba(255,255,255,.06)}
+  .nav{display:flex;align-items:center;gap:32px;height:96px}
+  .brand{display:flex;align-items:center;gap:14px;margin-right:auto}
+  .brand .badge{background:#fff;border-radius:6px;padding:6px 8px;height:52px;display:flex;align-items:center}
+  .brand .badge img{height:100%;width:auto}
+  .brand b{display:block;font-family:var(--head);font-size:1.75rem;color:#fff;text-transform:uppercase;line-height:1}
+  .brand small{display:block;color:var(--gold);font-weight:600;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;margin-top:5px;white-space:nowrap}
+  .menu{display:flex;gap:28px;list-style:none}
+  .menu a{color:#fff;font-weight:700;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}
+  .menu a:hover{color:var(--gold)}
+  .phone{display:flex;align-items:center;gap:8px;color:#fff;font-weight:700;white-space:nowrap}
+  .phone svg{width:18px;height:18px;color:var(--gold)}
+  .nav .btn{padding:14px 24px;font-size:.92rem}
+  .burger{display:none;background:none;border:0;color:#fff;cursor:pointer}
+  .burger svg{width:30px;height:30px}
+
+  /* Hero */
+  .hero{padding:96px 0 110px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+  .hero h1{font-size:clamp(2.8rem,6vw,4.6rem);margin-bottom:26px}
+  .hero p{font-size:1.2rem;color:#e3e9f2;max-width:540px;font-weight:500}
+  .cta{display:flex;gap:16px;margin-top:38px;flex-wrap:wrap}
+  .hero-photo{position:relative}
+  .hero-photo img{border-radius:6px;aspect-ratio:4/4.3;object-fit:cover;object-position:center 20%;width:100%;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+  .hero-photo .tag{position:absolute;left:-18px;bottom:32px;background:var(--red);color:#fff;font-family:var(--head);font-size:1.6rem;text-transform:uppercase;padding:10px 22px;border-radius:2px}
+
+  /* Stats strip */
+  .stats{padding:40px 0;border-bottom:1px solid var(--line)}
+  .stats .wrap{display:flex;align-items:center;gap:32px;justify-content:space-between;flex-wrap:wrap}
+  .stat b{display:block;font-family:var(--head);font-size:2.9rem;color:var(--red);text-transform:none;line-height:1}
+  .stat span{font-weight:600;color:var(--ink)}
+
+  /* Photo cards */
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+  .pcard{position:relative;aspect-ratio:2/3;border-radius:4px;overflow:hidden;color:#fff}
+  .pcard .ph{position:absolute;inset:0;align-items:flex-start}
+  .pcard .ov{position:absolute;inset:auto 0 0 0;padding:70px 18px 18px;background:linear-gradient(transparent,rgba(10,31,56,.95))}
+  .pcard h3{font-size:1.75rem}
+  .pcard small{display:block;color:var(--gold);font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;margin-top:6px}
+
+  /* Results */
+  .results{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+  .res{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:4px;padding:26px 22px}
+  .res .ind{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+  .res b{display:block;font-family:var(--head);font-size:3rem;color:var(--red);line-height:1;margin:14px 0 4px}
+  .res .what{font-weight:700;margin-bottom:10px}
+  .res p{color:var(--ink-2);font-size:.95rem}
+
+  /* Reviews */
+  .rev-head{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+  .vcard{background:#fff;color:var(--ink);border-radius:6px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+  .vcard .v{position:relative}
+  .vcard .v img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .vcard .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--red);border:0;color:#fff;font-size:1.4rem;cursor:pointer}
+  .vcard .meta{padding:16px 20px}
+  .vcard .meta b{display:block}
+  .vcard .meta span{color:var(--ink-2);font-size:.9rem}
+  .rlabel{display:flex;justify-content:space-between;margin:48px 0 14px;font-weight:700;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .q{background:#fff;color:var(--ink);border-radius:4px;padding:24px;position:relative}
+  .q::before{content:"“";position:absolute;right:18px;top:4px;font-family:Georgia,serif;font-size:3.4rem;color:var(--red);line-height:1}
+  .q h3{font-size:1.3rem;margin-bottom:10px;padding-right:30px}
+  .q p{font-size:.95rem;color:var(--ink-2)}
+  .q .by{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem}
+  .q .by i{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:.8rem}
+  .q.empty{background:transparent;border:2px dashed rgba(255,255,255,.3);color:#c5d1e2;display:flex;align-items:center;justify-content:center;text-align:center;min-height:200px}
+  .q.empty::before{content:none}
+
+  /* Services */
+  .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .s{background:#fff;border:1px solid var(--line);border-radius:4px;padding:28px}
+  .s .n{font-family:var(--head);font-size:1rem;color:var(--red);letter-spacing:.1em}
+  .s h3{font-size:1.6rem;margin:8px 0 10px}
+  .s p{color:var(--ink-2);font-size:.97rem}
+
+  /* About */
+  .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+  .about .ph{aspect-ratio:4/5;border-radius:6px}
+  .about p+p{margin-top:14px}
+  .about p{color:var(--ink-2);font-size:1.05rem}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+  .chips span{border:1px solid var(--line);background:#fff;border-radius:3px;padding:6px 12px;font-size:.88rem;font-weight:600}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+  .direct{margin-top:30px;display:grid;gap:14px}
+  .direct a{display:flex;gap:12px;align-items:center;font-weight:700;font-size:1.1rem}
+  .direct a i{width:44px;height:44px;border-radius:3px;background:rgba(255,255,255,.08);display:grid;place-items:center;font-style:normal;color:var(--gold)}
+  form{background:#fff;color:var(--ink);border-radius:6px;padding:32px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field{margin-bottom:14px}
+  label{display:block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+  input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:13px 14px;border:1px solid #cdd6e3;border-radius:3px;background:#fff}
+  textarea{min-height:110px}
+  form .btn{width:100%}
+
+  footer{background:var(--navy-2);color:#9fb0c7;font-size:.9rem}
+
+
+  /* Closing band */
+  .band{position:relative;text-align:center;padding:120px 0;color:#fff;background:linear-gradient(rgba(10,31,56,.82),rgba(10,31,56,.88)),linear-gradient(135deg,#2a4f7a,#0f2a4a 60%);}
+  .band .ph-note{position:absolute;right:16px;top:14px;font-size:.75rem;color:#9fb0c7}
+  .band h2{font-size:clamp(2.4rem,5vw,3.6rem);max-width:760px;margin:0 auto 18px}
+  .band p{max-width:560px;margin:0 auto;color:#d6deea}
+  .band .eyebrow{color:var(--gold)}
+  .band .cta{justify-content:center}
+  /* Contact detail rows */
+  .details{margin-top:28px;display:grid;gap:12px}
+  .details div{display:grid;grid-template-columns:110px 1fr;align-items:baseline}
+  .details span{font-weight:700;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .details a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  /* Footer columns */
+  footer{padding:64px 0 28px}
+  .fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+  .fcols h4{color:var(--gold);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+  .fcols a,.fcols p{display:block;color:#d6deea;font-size:.92rem;margin-bottom:8px}
+  .fcols .badge{background:#fff;border-radius:6px;padding:6px 8px;display:inline-block;margin-bottom:12px}
+  .fcols .badge img{height:40px;width:auto}
+  .fcols b{display:block;font-family:var(--head);font-size:1.5rem;color:#fff;text-transform:uppercase}
+  .fbottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;font-size:.85rem}
+  @media (max-width:860px){.fcols{grid-template-columns:1fr 1fr}.fcols>div:first-child{grid-column:1/-1}.band{padding:80px 0}}
+  .mbar{display:none}
+
+  @media (max-width:1060px){
+    .menu,.phone{display:none}
+    .burger{display:block}
+  }
+  @media (max-width:860px){
+    section{padding:64px 0}
+    .nav{height:76px;gap:14px}
+    .brand .badge{height:42px}
+    .brand b{font-size:1.4rem}
+    .nav .btn{display:none}
+    .hero{padding:48px 0 64px}
+    .hero-grid,.rev-head,.about,.contact-grid{grid-template-columns:1fr;gap:36px}
+    .hero-photo .tag{left:12px;bottom:16px;font-size:1.2rem}
+    .cta .btn{flex:1;padding:16px 12px;font-size:.92rem;letter-spacing:.05em}
+    .stats .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .stats .btn{grid-column:1/-1}
+    .cards{grid-template-columns:1fr 1fr}
+    .results,.quotes,.svc{grid-template-columns:1fr}
+    .row{grid-template-columns:1fr}
+    form{padding:22px}
+    .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy)}
+    .mbar a{flex:1;text-align:center;padding:14px 8px;border-radius:3px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.9rem}
+    .mbar .a1{background:var(--red);color:#fff}
+    .mbar .a2{border:2px solid #fff;color:#fff}
+    footer{padding-bottom:100px}
+  }
+  @media (max-width:420px){.brand small{display:none}.cards{grid-template-columns:1fr 1fr;gap:10px}.pcard h3{font-size:1.35rem}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav">
+    <a href="#" class="brand">
+      <span class="badge"><img src="logo-mark.png" alt="MV logo" width="480" height="228"></span>
+      <span><b>Marc Vicencio</b><small>Google Ads Specialist</small></span>
+    </a>
+    <ul class="menu">
+      <li><a href="#results">Results</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="phone" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+63 905 572 9028</a>
+    <a href="#contact" class="btn btn-red">Free Audit</a>
+    <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </nav>
+</header>
+
+<main>
+  <section class="dark hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">3+ years · 60+ Google Ads accounts</span>
+        <h1>Google Ads for local service businesses</h1>
+        <p>Search and Performance Max campaigns for home services, real estate, charters and law firms. More calls and bookings, tracked down to the dollar.</p>
+        <div class="cta">
+          <a href="#contact" class="btn btn-red">Get a Free Audit</a>
+          <a href="#results" class="btn btn-line">See Results</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="marc.jpg" alt="Marc Vicencio" width="1086" height="1357">
+        <span class="tag">Search · PMax · Tracking</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap">
+      <div class="stat"><b>60+</b><span>Client accounts managed</span></div>
+      <div class="stat"><b>3+ Years</b><span>Running Google Ads</span></div>
+      <div class="stat"><b>$14.33</b><span>Best cost per conversion</span></div>
+      <div class="stat"><b>Certified</b><span>Google Ads Search 2025–26</span></div>
+      <a href="#contact" class="btn btn-red">Free Audit</a>
+    </div>
+  </section>
+
+  <section class="light" id="who">
+    <div class="wrap">
+      <span class="eyebrow">Who I work with</span>
+      <h2>Built for businesses that run on leads</h2>
+      <div class="cards">
+        <div class="pcard"><div class="ph"><span><b>Photo</b>HVAC tech or service van</span></div><div class="ov"><h3>Home Services</h3><small>HVAC · Junk removal · Remodels →</small></div></div>
+        <div class="pcard"><div class="ph"><span><b>Photo</b>House with a sold sign</span></div><div class="ov"><h3>Real Estate</h3><small>Buyer &amp; seller leads →</small></div></div>
+        <div class="pcard"><div class="ph"><span><b>Photo</b>Charter boat on the water</span></div><div class="ov"><h3>Charters &amp; Tours</h3><small>Online bookings →</small></div></div>
+        <div class="pcard"><div class="ph"><span><b>Photo</b>Law office or consultation</span></div><div class="ov"><h3>Legal</h3><small>High-CPC lead gen →</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="wrap">
+      <span class="eyebrow">Proof of work</span>
+      <h2>Real numbers from live accounts</h2>
+      <p class="lead">Client names kept private. Every figure comes straight from the Google Ads account.</p>
+      <div class="results">
+        <div class="res"><span class="ind">Home Services</span><b>117+</b><div class="what">Conversions at $28.12 each</div><p>Tight cost control and optimized bidding.</p></div>
+        <div class="res"><span class="ind">Limousine Service</span><b>$14.33</b><div class="what">Cost per conversion, 54 total</div><p>Better search targeting and impression share.</p></div>
+        <div class="res"><span class="ind">Charter Boat</span><b>28+</b><div class="what">Bookings</div><p>Budget allocation, search optimization and tracking.</p></div>
+        <div class="res"><span class="ind">Legal (High-CPC)</span><b>19.44%</b><div class="what">Conversion rate</div><p>Qualified leads at a lower cost per acquisition.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="reviews">
+    <div class="wrap">
+      <div class="rev-head">
+        <div>
+          <span class="eyebrow">Hear from the people I work with</span>
+          <h2>Don't just take my word for it</h2>
+          <p class="lead">Real clients, on camera, talking about what it's like to work together.</p>
+        </div>
+        <div class="vcard">
+          <div class="v"><img src="review-avi-triskliving.jpg" alt="Avi video review" width="960" height="540"><button class="play" aria-label="Play">&#9654;</button></div>
+          <div class="meta"><b>Avi · TriskLiving Apartments</b><span>New Jersey · Video review, 0:30</span></div>
+        </div>
+      </div>
+      <div class="rlabel"><span>What clients are saying</span><span>Swipe for more →</span></div>
+      <div class="quotes">
+        <div class="q"><h3><span class="fill">[Short headline from Avi]</span></h3><p><span class="fill">[One or two sentences from his video, word for word.]</span></p><div class="by"><i>A</i><div><b>Avi</b><br>TriskLiving Apartments</div></div></div>
+        <div class="q empty">Space for your next client review.<br>Ask happy clients for 2–3 sentences.</div>
+        <div class="q empty">Space for your next client review.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" id="services">
+    <div class="wrap">
+      <span class="eyebrow">How I help</span>
+      <h2>What I do for your account</h2>
+      <div class="svc">
+        <div class="s"><span class="n">01</span><h3>Campaign Build</h3><p>Search and PMax campaigns structured around search intent, with the right keywords, bidding and targeting from day one.</p></div>
+        <div class="s"><span class="n">02</span><h3>Account Audits</h3><p>A full review to find wasted spend, structure issues and missed opportunities, with clear next steps.</p></div>
+        <div class="s"><span class="n">03</span><h3>Optimization</h3><p>Search term reviews, negative keywords, bid and budget changes to keep results improving.</p></div>
+        <div class="s"><span class="n">04</span><h3>Conversion Tracking</h3><p>GA4 and Tag Manager for forms, bookings and calls, so you know which ads bring in leads.</p></div>
+        <div class="s"><span class="n">05</span><h3>Keyword Research</h3><p>Competitor and market research to find the high-intent searches in your area.</p></div>
+        <div class="s"><span class="n">06</span><h3>Landing Pages</h3><p>Practical feedback on messaging and calls-to-action to turn more clicks into leads.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="ph"><span><b>Photo needed: you at work</b>At your desk with your laptop, natural light. Phone photo is fine.</span></div>
+      <div>
+        <span class="eyebrow">About Marc</span>
+        <h2>From the phones to paid search</h2>
+        <p>I'm a Google Ads Specialist from the Philippines. Today I'm a Senior Digital Marketing Specialist at Saltwater Agency, managing up to 60+ accounts for water-based and service businesses.</p>
+        <p>Before ads, I spent years at Asurion and Sitel, where I led a team of 18 and lived inside metrics like CSAT and AHT. That's why I check the numbers every day and explain them in plain English.</p>
+        <div class="chips"><span>Google Ads</span><span>Ads Editor</span><span>Keyword Planner</span><span>GA4</span><span>Tag Manager</span><span>SpyFu</span><span>Google Trends</span><span>Claude</span><span>ChatGPT</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="eyebrow">Contact</span>
+        <h2>Let's grow your leads</h2>
+        <p class="lead">Tell me about your business and your budget. I reply within 24 hours, or message me on WhatsApp for a faster answer.</p>
+        <div class="details">
+          <div><span>Based in</span>Philippines · Clients worldwide</div>
+          <div><span>WhatsApp</span><a href="#">+63 905 572 9028</a></div>
+          <div><span>Email</span><a href="#">marcismael.vicencio@outlook.com</a></div>
+        </div>
+        <div class="cta"><a href="#" class="btn btn-red">WhatsApp Me</a></div>
+      </div>
+      <form onsubmit="return false">
+        <div class="row">
+          <div class="field"><label for="n">Name</label><input id="n" placeholder="Jane Smith"></div>
+          <div class="field"><label for="e">Email</label><input id="e" placeholder="jane@company.com"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="w">Website</label><input id="w" placeholder="yourbusiness.com"></div>
+          <div class="field"><label for="b">Monthly budget</label><select id="b"><option>Select one</option><option>Not running ads yet</option><option>Under $1,000</option><option>$1,000 – $3,000</option><option>$3,000 – $10,000</option><option>$10,000+</option></select></div>
+        </div>
+        <div class="field"><label for="m">Message</label><textarea id="m" placeholder="Tell me about your business and goals..."></textarea></div>
+        <button class="btn btn-red" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+  <section class="band">
+    <span class="ph-note">Background photo: you working, darkened with navy</span>
+    <div class="wrap">
+      <span class="eyebrow">Search · Performance Max · Tracking</span>
+      <h2>Your next 100 leads start here</h2>
+      <p>Send me your account and I'll show you, for free, where your budget is leaking and what I'd fix first.</p>
+      <div class="cta"><a href="#contact" class="btn btn-red">Get a Free Audit</a><a href="#" class="btn btn-line">WhatsApp Me</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div><span class="badge"><img src="logo-mark.png" alt="MV logo" width="480" height="228"></span><b>Marc Vicencio</b><p>Google Ads for local service businesses. Based in the Philippines.</p></div>
+      <div><h4>Services</h4><a href="#">Campaign Build</a><a href="#">Account Audits</a><a href="#">Conversion Tracking</a></div>
+      <div><h4>Work</h4><a href="#results">Results</a><a href="#reviews">Reviews</a><a href="#about">About</a></div>
+      <div><h4>Contact</h4><a href="#">+63 905 572 9028</a><a href="#">marcismael.vicencio@outlook.com</a></div>
+    </div>
+    <div class="fbottom"><span>© 2026 Marc Ismael Vicencio. All rights reserved.</span><span>Google Ads Search Certified 2025–26</span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="a1" href="#contact">Free Audit</a><a class="a2" href="#">WhatsApp</a></div>
+</body>
+</html>
