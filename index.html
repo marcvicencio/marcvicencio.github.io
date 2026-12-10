@@ -241,6 +241,10 @@
   .shot-cap b{display:block;font-size:1.05rem}
   .shot-cap span{color:var(--ink-2);font-size:.92rem}
   .shot-cap .verified{white-space:nowrap}
+  .track-note{display:flex;gap:16px;align-items:flex-start;background:var(--light);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:6px;padding:18px 22px;margin:0 0 22px}
+  .track-note .ti{flex:none;width:32px;height:32px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700}
+  .track-note b{display:block;font-size:1.05rem;margin-bottom:4px}
+  .track-note p{color:var(--ink-2);font-size:.95rem;margin:0}
   .swipe{display:none}
   @media (max-width:900px){.shot-cap{grid-template-columns:1fr;gap:6px}.shot-card a{overflow-x:auto}.shot-card img{min-width:640px}.swipe{display:block;font-size:.82rem;font-weight:600;color:var(--orange-ink);margin-top:6px}}
   /* "Connect with Marc" buzz */
@@ -375,7 +379,7 @@
     <div class="wrap">
       <span class="eyebrow"><span class="bars"><i></i><i></i><i></i></span>Proof, not promises</span>
       <h2>Real numbers from live accounts</h2>
-      <p class="lead">Client names stay private, but the numbers don't. Every figure comes straight from the live Google Ads account, and I'm happy to walk you through them on a call.</p>
+      <p class="lead">Every figure comes straight from a live Google Ads account, and I'm happy to walk you through them on a call.</p>
       <div class="results">
         <div class="res">
           <div class="txt"><span class="ind">Home services</span><b>117+</b><div class="what">Conversions at $28.12 each</div><p>Tight cost control and optimized bidding.</p></div>
@@ -392,15 +396,16 @@
       </div>
 
       <div class="dash-head">
-        <div><h3>Straight from the dashboard</h3><p>Unedited Google Ads screenshots from two accounts I manage. Last 30 days, client names hidden.</p><span class="swipe">Swipe the screenshots to see all numbers →</span></div>
+        <div><h3>Straight from the dashboard</h3><p>Unedited Google Ads screenshots from two accounts I manage, last 30 days.</p><span class="swipe">Swipe the screenshots to see all numbers →</span></div>
       </div>
+      <div class="track-note"><span class="ti" aria-hidden="true">✓</span><div><b>The right conversions, tracked correctly</b><p>A conversion here means a real lead or booking for the business, not a page view or a button click. Before I trust any number, I check that the account is tracking the right conversion action and counting it correctly, so the results you see are real results.</p></div></div>
       <div class="dash">
         <figure class="shot-card">
           <a href="results-account-1.jpg" target="_blank" rel="noopener"><img src="results-account-1.jpg" alt="Google Ads dashboard: 11.80% CTR, $1.19 average CPC, $16,752 conversion value, 18 conversions, $37.34 cost per conversion, $448.09 cost" width="2000" height="322" loading="lazy" decoding="async"></a>
           <figcaption class="shot-cap">
             <span class="big">37x</span>
             <div><b>$16,752 in conversion value from $448 in ad spend</b><span>18 conversions at $37.34 each, with an 11.8% click-through rate.</span></div>
-            <span class="verified">✓ Live account</span>
+            <span class="verified">✓ Live account · Verified tracking</span>
           </figcaption>
         </figure>
         <figure class="shot-card">
@@ -408,7 +413,7 @@
           <figcaption class="shot-cap">
             <span class="big">156</span>
             <div><b>Conversions at $14.23 each in 30 days</b><span>$18,663 in conversion value from $2,220 in ad spend, about 8x the spend, at a $0.90 average CPC.</span></div>
-            <span class="verified">✓ Live account</span>
+            <span class="verified">✓ Live account · Verified tracking</span>
           </figcaption>
         </figure>
       </div>
