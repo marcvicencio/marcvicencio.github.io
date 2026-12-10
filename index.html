@@ -217,6 +217,21 @@
   .fbottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;font-size:.85rem}
 
   .mbar{display:none}
+  /* Dashboard proof */
+  .dash-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin:64px 0 20px}
+  .dash-head h3{font-size:2rem}
+  .dash-head p{color:var(--ink-2);font-size:.95rem}
+  .dash{display:grid;gap:22px}
+  .shot-card{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 14px 34px rgba(15,42,74,.07)}
+  .shot-card a{display:block;border-bottom:1px solid var(--line);background:#fff}
+  .shot-card img{width:100%}
+  .shot-cap{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:20px 24px}
+  .shot-cap .big{font-family:var(--head);font-size:2.6rem;line-height:1;color:var(--orange-ink);white-space:nowrap}
+  .shot-cap b{display:block;font-size:1.05rem}
+  .shot-cap span{color:var(--ink-2);font-size:.92rem}
+  .shot-cap .verified{white-space:nowrap}
+  .swipe{display:none}
+  @media (max-width:900px){.shot-cap{grid-template-columns:1fr;gap:6px}.shot-card a{overflow-x:auto}.shot-card img{min-width:640px}.swipe{display:block;font-size:.82rem;font-weight:600;color:var(--orange-ink);margin-top:6px}}
   /* "Connect with Marc" buzz */
   .buzz{position:relative;animation:buzz 4s ease-in-out infinite}
   .buzz::after{content:"";position:absolute;inset:-3px;border-radius:5px;border:2px solid var(--orange);animation:ring 2s ease-out infinite;pointer-events:none}
@@ -363,6 +378,28 @@
         <div class="res">
           <div class="txt"><span class="ind">Legal (high-CPC)</span><b>19.44%</b><div class="what">Conversion rate</div><p>Qualified leads in an expensive market at a lower cost per acquisition.</p></div>
         </div>
+      </div>
+
+      <div class="dash-head">
+        <div><h3>Straight from the dashboard</h3><p>Unedited Google Ads screenshots from two accounts I manage. Last 30 days, client names hidden.</p><span class="swipe">Swipe the screenshots to see all numbers →</span></div>
+      </div>
+      <div class="dash">
+        <figure class="shot-card">
+          <a href="results-account-1.jpg" target="_blank" rel="noopener"><img src="results-account-1.jpg" alt="Google Ads dashboard: 11.80% CTR, $1.19 average CPC, $16,752 conversion value, 18 conversions, $37.34 cost per conversion, $448.09 cost" width="2000" height="322" loading="lazy" decoding="async"></a>
+          <figcaption class="shot-cap">
+            <span class="big">37x</span>
+            <div><b>$16,752 in conversion value from $448 in ad spend</b><span>18 conversions at $37.34 each, with an 11.8% click-through rate.</span></div>
+            <span class="verified">✓ Live account</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <a href="results-account-2.jpg" target="_blank" rel="noopener"><img src="results-account-2.jpg" alt="Google Ads dashboard: 11.09% CTR, $0.90 average CPC, 18,663.75 conversion value, 155.97 conversions, $14.23 cost per conversion, $2,220.08 cost" width="2000" height="316" loading="lazy" decoding="async"></a>
+          <figcaption class="shot-cap">
+            <span class="big">156</span>
+            <div><b>Conversions at $14.23 each in 30 days</b><span>$18,663 in conversion value from $2,220 in ad spend, about 8x the spend, at a $0.90 average CPC.</span></div>
+            <span class="verified">✓ Live account</span>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
