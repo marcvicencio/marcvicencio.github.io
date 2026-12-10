@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Marc Vicencio · Google Ads for local service businesses (PREVIEW)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  :root{
+    --paper:#f5f2ec;      /* warm off-white page */
+    --card:#fffdf9;       /* slightly lighter panels */
+    --ink:#1c1c1a;        /* main text */
+    --ink-2:#55534e;      /* secondary text */
+    --rule:#ddd7cc;       /* hairlines */
+    --navy:#1d3557;       /* brand: matches suit + logo */
+    --navy-dark:#142540;
+    --orange:#e39a2d;     /* small highlight only, from logo arrow */
+    --serif:'Newsreader',Georgia,serif;
+    --sans:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1.12}
+  h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:18px}
+  h3{font-size:1.35rem}
+  p+p{margin-top:14px}
+  .muted{color:var(--ink-2)}
+  section{padding:96px 0;border-top:1px solid var(--rule)}
+  .label{font-size:.85rem;color:var(--ink-2);margin-bottom:14px;display:block}
+
+  .btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:6px;font-size:.98rem;transition:background .15s}
+  .btn:hover{background:var(--navy-dark)}
+  .link{font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+  .link:hover{text-decoration-color:var(--orange)}
+
+  /* Placeholder frames for photos you still need */
+  .ph{background:repeating-linear-gradient(135deg,#ebe6dc 0 12px,#e6e0d5 12px 24px);border:1px dashed #b9b1a3;border-radius:4px;display:flex;align-items:flex-end;padding:14px;color:#5b564d;font-size:.82rem;line-height:1.4}
+  .ph b{display:block;color:var(--ink);font-size:.9rem}
+
+  /* Header */
+  header{border-bottom:1px solid var(--rule);background:var(--paper)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand img{height:26px;width:auto}
+  .brand span{font-family:var(--serif);font-size:1.3rem;font-weight:500}
+  .nav ul{display:flex;gap:32px;list-style:none;align-items:center}
+  .nav ul a{text-decoration:none;font-size:.95rem;color:var(--ink-2)}
+  .nav ul a:hover{color:var(--ink)}
+  .nav .btn{padding:10px 16px;font-size:.92rem;color:#fff}
+
+  /* Hero */
+  .hero{border-top:0;padding:72px 0 88px}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:end}
+  .hero h1{font-size:clamp(2.4rem,5.4vw,4rem);margin-bottom:24px}
+  .hero h1 em{font-style:italic;color:var(--navy)}
+  .hero p.intro{font-size:1.15rem;max-width:560px;color:var(--ink-2)}
+  .hero .actions{display:flex;gap:24px;align-items:center;margin-top:32px;flex-wrap:wrap}
+  .portrait figure{margin:0}
+  .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;filter:saturate(.9)}
+  .portrait figcaption{font-size:.85rem;color:var(--ink-2);margin-top:10px}
+  .facts{display:flex;gap:40px;margin-top:56px;padding-top:24px;border-top:1px solid var(--rule);flex-wrap:wrap;font-size:.95rem;color:var(--ink-2)}
+  .facts b{color:var(--ink);font-weight:600}
+
+  /* Results table */
+  .results-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+  table{width:100%;border-collapse:collapse;font-size:1rem}
+  th{text-align:left;font-weight:500;font-size:.85rem;color:var(--ink-2);padding:0 16px 12px 0;border-bottom:1px solid var(--ink)}
+  td{padding:22px 16px 22px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+  td.num{font-family:var(--serif);font-size:1.9rem;line-height:1;white-space:nowrap}
+  td.num small{display:block;font-family:var(--sans);font-size:.8rem;color:var(--ink-2);margin-top:6px}
+  td.ind{font-weight:600;width:22%}
+  .note{font-size:.85rem;color:var(--ink-2);margin-top:16px}
+
+  /* Case study */
+  .case{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  .case .ph{aspect-ratio:16/10}
+  .case dl{margin-top:24px}
+  .case dt{font-weight:600;margin-top:20px}
+  .case dd{color:var(--ink-2)}
+
+  /* How I work */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:40px;counter-reset:s}
+  .step{border-top:2px solid var(--ink);padding-top:18px}
+  .step h3{margin-bottom:10px}
+  .step h3::before{counter-increment:s;content:counter(s) ". ";color:var(--orange)}
+  .step p{color:var(--ink-2);font-size:.98rem}
+
+  /* Review */
+  .review{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .vbox{position:relative;border-radius:4px;overflow:hidden;background:#000}
+  .vbox img{width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.92}
+  .vbox .play{position:absolute;left:20px;bottom:20px;background:#fff;color:var(--ink);border:0;border-radius:999px;padding:10px 18px 10px 14px;font:600 .9rem var(--sans);display:flex;gap:8px;align-items:center;cursor:pointer}
+  blockquote{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.3}
+  blockquote::before{content:"“";color:var(--orange)}
+  blockquote::after{content:"”";color:var(--orange)}
+  .who{margin-top:20px;font-size:.95rem}
+  .who b{display:block}
+  .fill{background:#fbe7c4;padding:0 4px;border-radius:2px}
+
+  /* About */
+  .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+  .about .ph{aspect-ratio:4/5}
+  .about .text p{font-size:1.06rem}
+  .side{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:40px;padding-top:28px;border-top:1px solid var(--rule);font-size:.95rem}
+  .side h4{font-weight:600;font-size:.9rem;margin-bottom:8px}
+  .side p{color:var(--ink-2)}
+
+  /* Experience */
+  .jobs{margin-top:32px}
+  .job{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:24px 0;border-bottom:1px solid var(--rule)}
+  .job .when{color:var(--ink-2);font-size:.95rem}
+  .job h3{font-size:1.2rem}
+  .job p{color:var(--ink-2);margin-top:6px;font-size:.98rem}
+
+  /* Contact */
+  .contact{background:var(--navy);color:#fff;border-top:0}
+  .contact .label,.contact .muted{color:#b9c4d6}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+  .direct{margin-top:32px;font-size:1.05rem;line-height:2}
+  .direct a{color:#fff}
+  form{background:var(--card);color:var(--ink);padding:32px;border-radius:6px}
+  .field{margin-bottom:16px}
+  label{display:block;font-size:.88rem;font-weight:600;margin-bottom:6px}
+  input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border:1px solid #cfc8bb;border-radius:4px;background:#fff;color:var(--ink)}
+  textarea{min-height:110px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--navy);outline-offset:1px}
+  form .btn{width:100%;border:0;cursor:pointer;font:600 1rem var(--sans);margin-top:4px}
+  form small{display:block;color:var(--ink-2);margin-top:12px;font-size:.82rem}
+
+  footer{padding:32px 0;font-size:.88rem;color:var(--ink-2)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  /* Mobile sticky bar */
+  .mbar{display:none}
+
+  @media (max-width:860px){
+    body{font-size:16px}
+    section{padding:64px 0}
+    .nav ul{display:none}
+    .hero{padding:40px 0 56px}
+    .hero-grid,.results-head,.case,.review,.about,.contact-grid{grid-template-columns:1fr;gap:32px}
+    .portrait{max-width:200px}
+    .facts{gap:14px 28px;margin-top:40px}
+    .steps{grid-template-columns:1fr;gap:28px}
+    .job{grid-template-columns:1fr;gap:4px}
+    .side{grid-template-columns:1fr;gap:20px}
+    table thead{display:none}
+    table,tbody,tr,td{display:block;width:100%}
+    tr{padding:18px 0;border-bottom:1px solid var(--rule)}
+    td{border:0;padding:2px 0}
+    td.ind{width:auto;font-size:.9rem;color:var(--ink-2);font-weight:500}
+    td.num{font-size:1.7rem;margin:4px 0 8px}
+    td.num small{display:inline;margin-left:6px}
+    form{padding:22px}
+    .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(245,242,236,.97);border-top:1px solid var(--rule);z-index:20}
+    .mbar a{flex:1;text-align:center;padding:13px 10px;border-radius:6px;font-weight:600;font-size:.95rem;text-decoration:none}
+    .mbar .a1{background:var(--navy);color:#fff}
+    .mbar .a2{border:1px solid var(--ink);color:var(--ink);background:var(--paper)}
+    footer{padding-bottom:96px}
+  }
+  @media (max-width:420px){.brand span{font-size:1.15rem}.nav .btn{padding:9px 12px}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav">
+    <a class="brand" href="#"><img src="logo-mark.png" alt="" width="480" height="228"><span>Marc Vicencio</span></a>
+    <ul>
+      <li><a href="#work">Results</a></li>
+      <li><a href="#process">How I work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact" class="btn">Book a free review</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="label">Google Ads specialist · Philippines, working with US businesses</span>
+          <h1>I run Google Ads for local service businesses that <em>need the phone to ring.</em></h1>
+          <p class="intro">HVAC companies, junk removal crews, boat charters, real estate teams and law firms. I set up tracking first, so every dollar you spend can be traced to a call, a form or a booking.</p>
+          <div class="actions">
+            <a href="#contact" class="btn">Book a free account review</a>
+            <a href="#" class="link">Or message me on WhatsApp</a>
+          </div>
+        </div>
+        <div class="portrait">
+          <figure>
+            <img src="marc.jpg" alt="Marc Vicencio" width="1086" height="1357">
+            <figcaption>Marc Vicencio, Philippines</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="facts">
+        <span><b>60+</b> accounts managed</span>
+        <span><b>3 years</b> in Google Ads</span>
+        <span><b>Google Ads Search</b> certified, 2025–26</span>
+        <span>Currently at <b>Saltwater Agency</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="results-head">
+        <div>
+          <span class="label">Results</span>
+          <h2>Numbers from accounts I manage</h2>
+        </div>
+        <p class="muted">Client names are kept private. Every figure is copied from the live Google Ads account, and I'm happy to walk you through the screenshots on a call.</p>
+      </div>
+      <table>
+        <thead><tr><th>Industry</th><th>Result</th><th>What I changed</th></tr></thead>
+        <tbody>
+          <tr><td class="ind">Home services</td><td class="num">117 <small>conversions at $28.12 each</small></td><td>Tight cost control and bidding changes. <span class="fill">[One sentence: what exactly did you change?]</span></td></tr>
+          <tr><td class="ind">Limousine service</td><td class="num">$14.33 <small>per conversion, 54 total</small></td><td>Sharper search targeting and higher impression share on the searches that booked.</td></tr>
+          <tr><td class="ind">Charter boat</td><td class="num">28 <small>bookings</small></td><td>Moved budget to what was working and tracked bookings end to end. <span class="fill">[Add a specific detail]</span></td></tr>
+          <tr><td class="ind">Legal (asbestos)</td><td class="num">19.4% <small>conversion rate</small></td><td>Kept qualified leads coming in one of the most expensive keyword markets while lowering cost per acquisition.</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Highlighted text in this preview = details for you to check or fill in before it goes live.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap case">
+      <div class="ph"><span><b>Image needed: Google Ads screenshot</b>Overview tab of the charter boat account, client name and URL blurred. A real screenshot is the strongest proof on the page.</span></div>
+      <div>
+        <span class="label">Case study</span>
+        <h3>A charter boat company in <span class="fill">[state]</span> that was paying for clicks it couldn't see</h3>
+        <dl>
+          <dt>The problem</dt>
+          <dd><span class="fill">[Example: ads were running, but nobody knew which ones led to bookings.]</span></dd>
+          <dt>What I did</dt>
+          <dd><span class="fill">[Example: set up booking tracking in GA4 and Tag Manager, then moved budget to the searches that booked.]</span></dd>
+          <dt>Result</dt>
+          <dd>28 tracked bookings in <span class="fill">[time period]</span>, with a clear cost per booking for the first time.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <span class="label">How I work</span>
+      <h2>What happens after you get in touch</h2>
+      <div class="steps">
+        <div class="step"><h3>A free review</h3><p>You give me read-only access. Within <span class="fill">[a few days]</span> I send a short video walking through what's working, what's wasting money and what I'd change first.</p></div>
+        <div class="step"><h3>Tracking, then campaigns</h3><p>Before touching bids, I make sure calls, forms and bookings are tracked properly. Then I rebuild or tidy the campaigns around how your customers actually search.</p></div>
+        <div class="step"><h3>Weekly check-ins</h3><p>Every week you get a short update in plain English: what we spent, what came in and what I'm testing next. No 30-page PDF reports.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap review">
+      <div class="vbox">
+        <img src="review-avi-triskliving.jpg" alt="Video review from Avi" width="960" height="540">
+        <button class="play" type="button">&#9654; Watch Avi's review · 0:30</button>
+      </div>
+      <div>
+        <span class="label">From a client</span>
+        <blockquote><span class="fill">A short line from Avi's video goes here, in his own words.</span></blockquote>
+        <p class="who"><b>Avi</b><span class="muted">TriskLiving Apartments, New Jersey</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="ph"><span><b>Image needed: a relaxed photo of you working</b>At your desk with your laptop, natural light, no suit. Clients like to see who they'll be messaging.</span></div>
+      <div class="text">
+        <span class="label">About</span>
+        <h2>Hi, I'm Marc.</h2>
+        <p>I got into Google Ads after years on the phones at Sitel and Asurion, where I ended up leading a team of 18. That job taught me to live in the numbers and to explain them simply, which turns out to be most of what good ad management is.</p>
+        <p>Today I manage accounts at Saltwater Agency <span class="fill">and take on a few direct clients.</span> <span class="fill">[I work US hours from the Philippines, so you'll hear back the same business day.]</span></p>
+        <div class="side">
+          <div><h4>Who I work with</h4><p>Home services, real estate, boat tours and charters, wedding and event vendors, law firms, and agencies that need a reliable Google Ads person.</p></div>
+          <div><h4>Tools</h4><p>Google Ads and Ads Editor, Keyword Planner, GA4, Google Tag Manager, SpyFu, Looker Studio <span class="fill">[check]</span>.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="label">Experience</span>
+      <h2>Where I've worked</h2>
+      <div class="jobs">
+        <div class="job"><div class="when"><span class="fill">[year]</span> – now</div><div><h3>Senior Digital Marketing Specialist, Saltwater Agency</h3><p>Up to 60+ Google Ads accounts for water-based and service businesses. Builds, audits, tracking and day-to-day optimization.</p></div></div>
+        <div class="job"><div class="when"><span class="fill">[years]</span></div><div><h3>Google Ads Specialist, project-based</h3><p>Lead generation for HVAC, junk removal, kitchen renovation, wedding photography and real estate clients.</p></div></div>
+        <div class="job"><div class="when"><span class="fill">[years]</span></div><div><h3>Team Lead, Asurion</h3><p>Led 18 support experts against AHT, CSAT and sales targets.</p></div></div>
+        <div class="job"><div class="when"><span class="fill">[years]</span></div><div><h3>Technical Support, Sitel</h3><p>Phone and remote support for satellite TV and internet customers.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="label">Contact</span>
+        <h2>Tell me about your account</h2>
+        <p class="muted">Send a few lines about your business and what you spend each month. I'll reply within one business day, usually sooner.</p>
+        <p class="direct">
+          <a href="#">marcismael.vicencio@outlook.com</a><br>
+          <a href="#">WhatsApp +63 905 572 9028</a>
+        </p>
+      </div>
+      <form onsubmit="return false">
+        <div class="field"><label for="n">Name</label><input id="n" placeholder="Jane Smith"></div>
+        <div class="field"><label for="e">Email</label><input id="e" placeholder="jane@company.com"></div>
+        <div class="field"><label for="b">Monthly ad budget</label><select id="b"><option>Select one</option><option>Not running ads yet</option><option>Under $1,000</option><option>$1,000 – $3,000</option><option>$3,000 – $10,000</option><option>$10,000+</option></select></div>
+        <div class="field"><label for="m">What's going on with your ads?</label><textarea id="m" placeholder="e.g. We spend $2k a month and calls have dropped since March."></textarea></div>
+        <button class="btn" type="submit">Send</button>
+        <small>I'll only use your details to reply to you.</small>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Marc Ismael Vicencio</span><span>Google Ads for local service businesses</span></div>
+</footer>
+
+<div class="mbar"><a class="a1" href="#contact">Free review</a><a class="a2" href="#">WhatsApp</a></div>
+</body>
+</html>

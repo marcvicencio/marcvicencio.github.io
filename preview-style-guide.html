@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Style guide (PREVIEW)</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f5f2ec;color:#1c1c1a;font:16px/1.55 'Instrument Sans',system-ui,sans-serif;padding:48px 24px}
+.w{max-width:1000px;margin:0 auto}
+h1,h2{font-family:'Newsreader',serif;font-weight:500}
+h1{font-size:2.6rem;margin-bottom:6px}
+h2{font-size:1.7rem;margin:56px 0 18px;padding-top:24px;border-top:1px solid #ddd7cc}
+.m{color:#55534e}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.c{border:1px solid #ddd7cc;border-radius:6px;overflow:hidden;background:#fffdf9}
+.c i{display:block;height:90px}
+.c div{padding:10px 12px;font-size:.88rem}.c b{display:block}
+.ty{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{background:#fffdf9;border:1px solid #ddd7cc;border-radius:6px;padding:22px}
+.big{font-family:'Newsreader',serif;font-size:2.4rem;line-height:1.1}
+table{width:100%;border-collapse:collapse;background:#fffdf9;border:1px solid #ddd7cc}
+td,th{padding:14px 16px;border-bottom:1px solid #ddd7cc;vertical-align:top;text-align:left;font-size:.95rem}
+th{font-size:.82rem;color:#55534e;font-weight:600}
+td.o{color:#8a3b2e}td.n{color:#1d5a3a}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.shot{background:#fffdf9;border:1px solid #ddd7cc;border-radius:6px;padding:18px}
+.shot b{display:block;margin-bottom:6px}
+.shot span{display:inline-block;font-size:.78rem;background:#1d3557;color:#fff;border-radius:3px;padding:1px 7px;margin-bottom:10px}
+.shot span.opt{background:#ddd7cc;color:#1c1c1a}
+ul.l{padding-left:20px}ul.l li{margin:6px 0}
+@media(max-width:700px){.ty{grid-template-columns:1fr}table,tbody,tr,td,th{display:block}thead{display:none}tr{border-bottom:1px solid #ddd7cc}td{border:0;padding:8px 14px}}
+</style></head><body><div class="w">
+<h1>New look: style guide</h1>
+<p class="m">Preview only. Nothing here is on your live site.</p>
+
+<h2>1. Colors</h2>
+<p class="m" style="margin-bottom:16px">One main color, taken from your suit and logo, and one small highlight from the logo's arrow. No gold gradients, no glow.</p>
+<div class="sw">
+<div class="c"><i style="background:#f5f2ec"></i><div><b>Paper #F5F2EC</b>Page background</div></div>
+<div class="c"><i style="background:#1c1c1a"></i><div><b>Ink #1C1C1A</b>Headings and text</div></div>
+<div class="c"><i style="background:#55534e"></i><div><b>Stone #55534E</b>Secondary text</div></div>
+<div class="c"><i style="background:#1d3557"></i><div><b>Navy #1D3557</b>Buttons, contact section</div></div>
+<div class="c"><i style="background:#e39a2d"></i><div><b>Orange #E39A2D</b>Tiny accents only</div></div>
+<div class="c"><i style="background:#ddd7cc"></i><div><b>Line #DDD7CC</b>Thin dividers</div></div>
+</div>
+
+<h2>2. Fonts</h2>
+<div class="ty">
+<div class="box"><p class="m" style="font-size:.85rem;margin-bottom:8px">Headings: Newsreader (serif)</p><p class="big">Numbers from accounts I manage</p><p class="m" style="margin-top:10px">A serif feels like a magazine or a law firm, not a template.</p></div>
+<div class="box"><p class="m" style="font-size:.85rem;margin-bottom:8px">Body text: Instrument Sans</p><p style="font-size:1.1rem">Every week you get a short update in plain English: what we spent, what came in and what I'm testing next.</p><p class="m" style="margin-top:10px">Clean and easy to read on phones.</p></div>
+</div>
+
+<h2>3. Writing: what makes a site sound like AI</h2>
+<table><thead><tr><th>Sounds like AI / template</th><th>Sounds like a real person</th><th>Why</th></tr></thead><tbody>
+<tr><td class="o">Google Ads that bring in qualified leads, not just clicks.</td><td class="n">I run Google Ads for local service businesses that need the phone to ring.</td><td>"X, not just Y" is the most common AI headline pattern.</td></tr>
+<tr><td class="o">Turning ad spend into real customers</td><td class="n">Hi, I'm Marc.</td><td>Slogans as headings feel generated. Plain words feel human.</td></tr>
+<tr><td class="o">What I optimize for: Cost per lead ↓ Lower, Lead quality ↑ Higher</td><td class="n">117 conversions at $28.12 each, for a home services company.</td><td>Vague arrows say nothing. Specific numbers build trust.</td></tr>
+<tr><td class="o">Clear, honest reporting</td><td class="n">No 30-page PDF reports. A short weekly update in plain English.</td><td>Show what it looks like instead of claiming a quality.</td></tr>
+<tr><td class="o">Uppercase label above every section (ABOUT ME, HOW I HELP, PROOF OF WORK)</td><td class="n">Labels only where needed, in normal case.</td><td>Repeated eyebrow labels are a template giveaway.</td></tr>
+</tbody></table>
+
+<h2>4. Layout changes</h2>
+<ul class="l">
+<li><b>Removed:</b> buzzing/glowing button, moving chart background, scrolling tools strip, 6 icon cards, numbered 01–06 service boxes, gradient buttons. These are the main "AI template" signals.</li>
+<li><b>Added:</b> results table with what you changed, one real case study with a screenshot, a 3-step "what happens next", a personal About with a candid photo.</li>
+<li><b>Fewer menu items:</b> Results, How I work, About, plus one button. Seven links is too many.</li>
+<li><b>Mobile:</b> one column, headline first, photo below it, and a bar fixed to the bottom of the screen with "Free review" and "WhatsApp" so the contact buttons are always one tap away.</li>
+</ul>
+
+<h2>5. Photos you need</h2>
+<div class="shots">
+<div class="shot"><span>Must have</span><b>Google Ads screenshots</b>2–3 screenshots of real results (Overview or Campaigns tab). Blur the client name and website. This is the strongest proof on the page.</div>
+<div class="shot"><span>Must have</span><b>Candid work photo</b>You at your desk with a laptop, natural window light, casual shirt. Phone camera is fine, landscape or portrait.</div>
+<div class="shot"><span>Must have</span><b>Quote from Avi</b>One sentence from his video, written out word for word.</div>
+<div class="shot"><span class="opt">Nice to have</span><b>Certificate image</b>Screenshot of your Google Ads Search certificate (from Skillshop).</div>
+<div class="shot"><span class="opt">Nice to have</span><b>A second headshot</b>Same quality as your current one but smiling, or without the jacket. The suit photo stays at the top.</div>
+<div class="shot"><span class="opt">Nice to have</span><b>Client logos</b>Only if clients say yes. A row of 3–5 grey logos looks very real.</div>
+</div>
+<p class="m" style="margin-top:20px">Avoid stock photos and AI-generated images. Real, slightly imperfect photos are what make a site feel human.</p>
+</div></body></html>
