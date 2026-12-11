@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marc Ismael Vicencio | Google Ads Specialist</title>
+<meta name="description" content="Marc Ismael Vicencio, certified Google Ads specialist. Search and Performance Max campaigns that bring more calls and bookings for home services, real estate, local businesses and law firms. Also SEO and website optimization suggestions.">
+<meta property="og:title" content="Marc Ismael Vicencio | Google Ads Specialist">
+<meta property="og:description" content="More calls. Less wasted ad spend. Certified Google Ads specialist.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://marcvicencio.github.io/marc.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* =========================================================
+   Modern Architectural Minimalism
+   Tokens → base → components → sections → responsive
+   ========================================================= */
+:root{
+  --white:#FFFFFF; --soft:#F4F5F7; --ink:#202124; --ink-2:#626A75;
+  --cobalt:#477BFF; --cobalt-ink:#2D5BD8; /* darker cobalt for small text: passes WCAG AA on white */
+  --sky:#DCE6FF; --line:#E6E9EF; --line-2:#D3D8E1;
+  --night:#202124; --night-2:#17181B; --night-line:#34363B; --night-ink:#B4BAC4;
+  --head:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --wrap:1320px; --gut:clamp(20px,4vw,48px); --sec:clamp(80px,10vw,148px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{font:400 16px/1.65 var(--body);color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px}
+::selection{background:var(--sky)}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-height:1.08;color:var(--ink)}
+h2{font-size:clamp(2rem,3.6vw,3.25rem);letter-spacing:-.035em}
+h3{font-size:1.3rem}
+p{max-width:68ch}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+section{padding:var(--sec) 0;position:relative}
+.soft{background:var(--soft)}
+.night{background:var(--night);color:#fff}
+.night h1,.night h2,.night h3{color:#fff}
+
+/* ---------- Labels & section heads ---------- */
+.eyebrow{font:500 .75rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.idx{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.idx .n::before{content:attr(data-n)}
+.idx .n{font:600 .75rem/1 var(--body);letter-spacing:.08em;color:var(--cobalt-ink);font-variant-numeric:tabular-nums}
+.idx .rule{width:56px;height:1px;background:var(--cobalt)}
+.night .idx .n{color:#8FB0FF}.night .eyebrow{color:#fff}
+.sec-head{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:end;margin-bottom:clamp(48px,6vw,80px)}
+.sec-head .idx{grid-column:1/-1}
+.sec-head h2{grid-column:1/8}
+.sec-head .lead{grid-column:9/13;margin-top:0}
+.lead{font-size:1.0625rem;line-height:1.7;color:var(--ink-2)}
+.night .lead{color:var(--night-ink)}
+.label{display:block;font:500 .72rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+
+/* ---------- Buttons & links ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 .8125rem/1 var(--body);letter-spacing:.1em;text-transform:uppercase;padding:18px 26px;border:1px solid var(--ink);border-radius:0;cursor:pointer;white-space:nowrap;transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.btn-solid{background:var(--ink);color:#fff}
+.btn-solid:hover{background:var(--cobalt);border-color:var(--cobalt)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.night .btn-line{border-color:#fff;color:#fff}.night .btn-line:hover{background:#fff;color:var(--ink)}
+.night .btn-solid{background:#fff;color:var(--ink);border-color:#fff}.night .btn-solid:hover{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.btn .arr::after{content:"→"}.btn .arr{transition:transform .25s var(--ease)}.btn:hover .arr{transform:translateX(4px)}
+.ulink{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;transition:background-size .3s var(--ease)}
+.ulink:hover{background-size:0 1px;background-position:100% 100%}
+/* Connect CTA: a quiet, living signal instead of a loud shake */
+.buzz .dot{width:8px;height:8px;border-radius:50%;background:var(--cobalt);position:relative;flex:none}
+.buzz .dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid var(--cobalt);animation:ping 1.8s var(--ease) infinite}
+.btn-solid.buzz:hover .dot{background:#fff}.btn-solid.buzz:hover .dot::after{border-color:#fff}
+@keyframes ping{0%{transform:scale(.4);opacity:1}80%,100%{transform:scale(1.6);opacity:0}}
+
+/* ---------- Header ---------- */
+header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.top.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px -20px rgba(32,33,36,.25)}
+.nav{display:flex;align-items:center;gap:32px;height:76px}
+.brand{display:flex;align-items:center;gap:14px;margin-right:auto}
+.brand .badge{height:30px;display:flex;align-items:center}
+.brand .badge img{height:100%;width:auto}
+.brand b{display:block;font:700 1rem/1.1 var(--head);letter-spacing:-.01em}
+.brand small{display:block;font:500 .7rem/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.brand .sep{width:1px;height:28px;background:var(--line)}
+.menu{display:flex;gap:30px;list-style:none}
+.menu a{font:500 .75rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);padding:8px 0;position:relative;transition:color .2s}
+.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--cobalt);transition:right .3s var(--ease)}
+.menu a:hover,.menu a.active{color:var(--ink)}
+.menu a:hover::after,.menu a.active::after{right:0}
+.nav .btn{padding:14px 20px}
+.burger{display:none;background:none;border:1px solid var(--line);width:44px;height:44px;cursor:pointer;place-items:center}
+.burger svg{width:20px;height:20px}
+
+/* ---------- Hero ---------- */
+.hero{padding:0;overflow:hidden}
+.guides{position:absolute;inset:0;pointer-events:none}
+.guides .wrap{height:100%;display:grid;grid-template-columns:repeat(4,1fr)}
+.guides i{border-left:1px solid var(--line);opacity:.5}
+.guides i:last-child{border-right:1px solid var(--line)}
+.hero-grid{position:relative;display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;padding-top:clamp(56px,7vw,104px);padding-bottom:clamp(56px,6vw,88px)}
+.hero-copy{grid-column:1/8;display:flex;flex-direction:column;justify-content:center;padding-right:24px}
+.status{display:inline-flex;align-items:center;gap:12px;font:500 .75rem/1.4 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:36px}
+.status i{width:8px;height:8px;border-radius:50%;background:#1E9E5A;box-shadow:0 0 0 4px rgba(30,158,90,.14)}
+h1{font-family:var(--head);font-weight:800;font-size:clamp(3rem,6.4vw,6.25rem);line-height:.96;letter-spacing:-.045em}
+h1 span{color:var(--cobalt)}
+h1,h2,.appr-close p{text-wrap:balance}
+.hero-lead{margin-top:36px;font-size:1.125rem;line-height:1.7;color:var(--ink-2);max-width:54ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.micro{margin-top:22px;font-size:.9rem;color:var(--ink-2)}
+.micro a{color:var(--ink)}
+.hero-photo{grid-column:8/13;align-self:end}
+.frame{position:relative;background:var(--soft)}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.04);transition:filter .8s var(--ease)}
+.hero-photo:hover .frame img{filter:grayscale(0) contrast(1)}
+.cross{position:absolute;width:14px;height:14px;pointer-events:none}
+.cross::before,.cross::after{content:"";position:absolute;background:var(--cobalt)}
+.cross::before{left:6px;top:0;width:1px;height:14px}.cross::after{top:6px;left:0;width:14px;height:1px}
+.cross.tl{top:14px;left:14px}.cross.br{bottom:14px;right:14px}
+.sig{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--ink);transition:color .2s}
+.sig img{width:40px;height:40px;flex:none}
+.sig b{font:600 .8rem/1.3 var(--body);letter-spacing:.04em}
+.sig b,.sig .yr{display:block}.sig .yr{font-size:.8rem;color:var(--ink-2)}
+.sig small{margin-left:auto;font:600 .72rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--cobalt-ink)}
+.sig:hover small{text-decoration:underline}
+
+/* Proof bar: an architectural stat strip */
+.proof{position:relative;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,1fr) auto}
+.stat{padding:30px 24px 28px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font:700 clamp(2rem,3.2vw,2.75rem)/1 var(--head);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:12px;font:500 .72rem/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.proof .btn{align-self:center;margin-left:24px}
+
+/* ---------- Results ---------- */
+.ledger{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.led{padding:28px 28px 36px;border-left:1px solid var(--line);display:flex;flex-direction:column}
+.led:first-child{border-left:0;padding-left:0}
+.led .ind{font:500 .72rem/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.led .fig{display:block;font:700 clamp(2.6rem,4.4vw,3.75rem)/1 var(--head);letter-spacing:-.05em;margin:40px 0 14px;font-variant-numeric:tabular-nums}
+.led .what{font-weight:600;font-size:.95rem;color:var(--ink);padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.led p{color:var(--ink-2);font-size:.92rem}
+
+.dash-intro{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;margin:clamp(88px,9vw,128px) 0 40px;align-items:start}
+.dash-head{grid-column:1/6}
+.dash-head h3{font-size:clamp(1.6rem,2.4vw,2.1rem);letter-spacing:-.03em;margin-bottom:14px}
+.dash-head p{color:var(--ink-2)}
+.swipe{display:none}
+.track-note{grid-column:7/13;display:grid;grid-template-columns:auto 1fr;gap:18px;padding:24px 0 0;border-top:2px solid var(--cobalt)}
+.track-note .ti{width:28px;height:28px;border:1px solid var(--cobalt);color:var(--cobalt-ink);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+.track-note b{display:block;font:700 1.05rem/1.3 var(--head);margin-bottom:6px}
+.track-note p{color:var(--ink-2);font-size:.95rem}
+.dash{display:grid;gap:56px}
+.dash>*,.shot-cap>*,.rev-grid>*,.cred>*,.appr>*{min-width:0}
+.shot{position:relative}
+.shot-no{position:absolute;top:-28px;left:0;font:600 .72rem/1 var(--body);letter-spacing:.14em;color:var(--ink-2)}
+.shot-img{display:block;border:1px solid var(--line);background:#fff;padding:clamp(8px,1.4vw,18px);transition:border-color .3s}
+.shot-img:hover{border-color:var(--ink)}
+.shot-img img{width:100%}
+.shot-cap{display:grid;grid-template-columns:minmax(120px,2fr) 7fr auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.shot-cap .big{font:700 clamp(2.2rem,3.6vw,3rem)/1 var(--head);letter-spacing:-.05em;color:var(--cobalt)}
+.shot-cap b{display:block;font:600 1.05rem/1.4 var(--body);margin-bottom:4px}
+.shot-cap div span{color:var(--ink-2);font-size:.95rem}
+.verified{display:inline-flex;align-items:center;gap:8px;font:500 .72rem/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);white-space:nowrap}
+
+/* ---------- Credentials ---------- */
+.cred{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:center}
+.cert-mat{grid-column:1/7;background:#fff;border:1px solid var(--line);padding:clamp(18px,3vw,44px);position:relative}
+.cert-img{display:block;transition:transform .5s var(--ease)}
+.cert-img:hover{transform:translateY(-4px)}
+.cert-img img{width:100%;box-shadow:0 30px 60px -30px rgba(32,33,36,.35)}
+.cred-body{grid-column:8/13}
+.cred-body .badge-lg{width:64px;height:64px;margin-bottom:32px}
+.cred-body h2{margin-bottom:20px}
+.cred dl{display:grid;grid-template-columns:150px 1fr;margin:36px 0 36px;border-top:1px solid var(--ink)}
+.cred dt,.cred dd{padding:14px 0;border-bottom:1px solid var(--line)}
+.cred dt{font:500 .72rem/1.6 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);padding-top:16px}
+.cred dd{font-weight:600;font-variant-numeric:tabular-nums}
+.find-me{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;margin-top:40px;padding-top:22px;border-top:1px solid var(--line)}
+.find-me span{width:100%;font:500 .72rem/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-bottom:6px}
+.find-me a{font-weight:600;font-size:.95rem}
+
+/* ---------- Approach ---------- */
+.appr{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:start}
+.appr-intro{grid-column:1/6;position:sticky;top:120px}
+.appr-intro h2{margin-bottom:24px}
+.appr-flow{list-style:none;margin-top:40px;border-top:1px solid var(--ink)}
+.appr-flow li{display:grid;grid-template-columns:48px 1fr;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.appr-flow span{font:600 .78rem/1 var(--body);color:var(--cobalt-ink);font-variant-numeric:tabular-nums}
+.appr-flow b{font:600 1.05rem/1.4 var(--head)}
+.appr-pick{margin-top:28px;font-weight:500;color:var(--ink-2)}
+.appr-pick .arr::after{content:" →";color:var(--cobalt-ink)}
+.appr-card{grid-column:7/13;border:1px solid var(--line);background:#fff}
+.appr-tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.appr-tabs button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:14px;align-items:flex-start;padding:22px 24px;position:relative;color:var(--ink-2);transition:color .2s,background .2s}
+.appr-tabs button+button{border-left:1px solid var(--line)}
+.appr-tabs button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--cobalt);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.appr-tabs button:hover{color:var(--ink);background:var(--soft)}
+.appr-tabs button:focus-visible{outline:2px solid var(--cobalt);outline-offset:-2px}
+.appr-tabs button[aria-selected="true"]{color:var(--ink)}
+.appr-tabs button[aria-selected="true"]::after{transform:scaleX(1)}
+.appr-tabs em{font:600 .78rem/1.5 var(--body);font-style:normal;color:var(--cobalt-ink)}
+.appr-tabs span{font:700 1.05rem/1.25 var(--head)}
+.appr-tabs small{display:block;margin-top:4px;font:400 .85rem/1.4 var(--body);color:var(--ink-2)}
+.appr-panel{padding:clamp(24px,3vw,40px)}
+.appr-panel:not([hidden]){animation:fadeup .45s var(--ease)}
+@keyframes fadeup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.kicker{display:block;font:500 .72rem/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt-ink)}
+.appr-panel h3{font-size:clamp(1.4rem,2vw,1.75rem);letter-spacing:-.025em;margin:12px 0 14px}
+.appr-panel>p{color:var(--ink-2)}
+.appr-panel .label{margin:32px 0 6px}
+.ticks{list-style:none}
+.ticks li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;padding:11px 0;border-bottom:1px solid var(--line);font-size:.97rem}
+.ticks svg{width:15px;height:15px;margin-top:5px;color:var(--cobalt)}
+.appr-why{margin-top:28px;padding:18px 20px;background:var(--soft);border-left:2px solid var(--cobalt);font-size:.94rem;color:var(--ink-2)}
+.appr-why b{color:var(--ink)}
+.arch{margin-top:clamp(80px,9vw,128px);display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;border-top:1px solid var(--ink);padding-top:40px}
+.arch-head{grid-column:1/5}
+.arch-head h3{font-size:clamp(1.5rem,2.2vw,1.9rem);letter-spacing:-.03em;margin:14px 0 16px}
+.arch-head p{color:var(--ink-2)}
+.arch-grid{grid-column:6/13;display:grid;grid-template-columns:1fr 1.3fr;gap:40px}
+.arch .label{margin-bottom:14px}
+.arch-chips{display:flex;flex-wrap:wrap;gap:8px}
+.arch-chips span{border:1px solid var(--line-2);padding:9px 14px;font-weight:500;font-size:.9rem;transition:border-color .2s,background .2s}
+.arch-chips span:hover{border-color:var(--ink)}
+.arch-chips .more{border-style:dashed;color:var(--ink-2);font-weight:400}
+.arch-foot{grid-column:6/13;margin-top:32px;padding-top:20px;border-top:1px solid var(--line);font-weight:600}
+.appr-close{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-top:clamp(72px,8vw,112px)}
+.appr-close p{font:800 clamp(2rem,4.2vw,3.75rem)/1 var(--head);letter-spacing:-.045em;max-width:16ch}
+.appr-close p span{color:var(--cobalt)}
+
+/* ---------- Process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.step{padding:28px 28px 8px;border-left:1px solid var(--line-2)}
+.step:first-child{border-left:0;padding-left:0}
+.step .when{font:500 .72rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt-ink)}
+.step h3{font-size:1.35rem;margin:56px 0 12px}
+.step p{color:var(--ink-2);font-size:.95rem}
+
+/* ---------- Services ---------- */
+.plans{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.plan{position:relative;display:flex;flex-direction:column;padding:36px 28px 32px;border-left:1px solid var(--line)}
+.plan:first-child{border-left:0;padding-left:0}
+.plan.main{background:var(--soft);padding-left:28px}
+.plan.main::before{content:"Most popular";position:absolute;top:-1px;left:0;right:0;height:3px;background:var(--cobalt);font-size:0}
+.plan.main::after{content:"Most popular";position:absolute;top:14px;right:20px;font:500 .66rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt-ink)}
+.plan h3{font-size:1.35rem;letter-spacing:-.02em;margin-bottom:12px;padding-right:20px}
+.plan .d{color:var(--ink-2);font-size:.95rem}
+.plan .note{margin-top:12px;font-size:.85rem;color:var(--ink-2);padding-left:12px;border-left:1px solid var(--cobalt)}
+.plan ul{list-style:none;margin:24px 0 32px;flex:1}
+.plan li{padding:9px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.plan li::before{content:"";display:inline-block;width:10px;height:1px;background:var(--cobalt);vertical-align:middle;margin-right:12px}
+.plan .btn{width:100%;padding:16px 14px}
+.how-work{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--line)}
+.how-work div{padding:22px 24px 22px 0}
+.how-work div+div{padding-left:24px;border-left:1px solid var(--line)}
+.how-work span{display:block;font:500 .72rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-bottom:10px}
+.how-work b{font:600 1rem/1.4 var(--head)}
+.tools-line{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:baseline;padding-top:22px;border-top:1px solid var(--line)}
+.tools-line .tl{font:500 .72rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px 0}
+.chips span{font-size:.92rem;font-weight:500}
+.chips span+span::before{content:"/";margin:0 12px;color:var(--line-2)}
+
+/* ---------- Reviews ---------- */
+.rev-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,4vw,64px);align-items:start}
+.rcard{display:flex;flex-direction:column}
+.rcard:nth-child(2){margin-top:clamp(0px,8vw,120px)}
+.vcard{background:#fff;border:1px solid var(--line)}
+.vcard .v{position:relative;overflow:hidden}
+.vcard video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.vcard .play{position:absolute;inset:0;width:100%;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:20px;text-align:center;color:#fff;background:var(--night)}
+.vcard .play::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/25% 100%;pointer-events:none}
+.vcard .play .pk{font:500 .7rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--night-ink)}
+.vcard .play .pi{flex:none;width:68px;height:68px;border-radius:50%;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-size:1.2rem;padding-left:4px;margin:14px 0 10px;transition:transform .35s var(--ease)}
+.vcard .play:hover .pi,.vcard .play:focus-visible .pi{transform:scale(1.08)}
+.vcard .play:focus-visible{outline:2px solid var(--cobalt);outline-offset:-2px}
+.vcard .play b{font:700 clamp(1.3rem,2.2vw,1.7rem)/1.1 var(--head);letter-spacing:-.02em;color:#fff}
+.vcard .play small{color:var(--night-ink);font-size:.85rem}
+.vcard .play.soon{position:relative;cursor:default;aspect-ratio:16/9}
+.vcard .play.soon .pi{background:transparent;border:1px solid var(--night-line);color:var(--night-ink);padding-left:0}
+.vcard .play.soon:hover .pi{transform:none}
+.vcard .v.playing .play{display:none}
+.vcard .meta{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-top:1px solid var(--line);font-size:.85rem}
+.vcard .meta b{font-weight:600}
+.vcard .meta span{color:var(--ink-2);font-variant-numeric:tabular-nums}
+.who{display:flex;gap:16px;align-items:center;margin-top:28px}
+.who b{display:block;font:700 1.05rem/1.3 var(--head)}
+.who span{display:block;color:var(--ink-2);font-size:.9rem}
+.who .clogo,.who .blogo{flex:none;width:52px;height:52px;border-radius:50%;border:1px solid var(--line)}
+.who .blogo{display:grid;place-items:center;padding:8px;background:#fff;overflow:hidden}
+.who .blogo img{max-width:100%;max-height:100%;width:auto;height:auto}
+.who-desc{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);color:var(--ink-2);font-size:.97rem}
+
+/* ---------- About ---------- */
+.about{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:start}
+.collage{grid-column:1/6;position:sticky;top:120px;padding-bottom:22%}
+.collage .main{width:82%;aspect-ratio:5/6;object-fit:cover;filter:grayscale(1) contrast(1.04)}
+.collage .side{position:absolute;right:0;bottom:0;width:44%;aspect-ratio:5/7;object-fit:cover;border:8px solid #fff;filter:grayscale(1) contrast(1.04)}
+.collage img{transition:filter .8s var(--ease)}
+.collage:hover img{filter:none}
+.pin{position:absolute;left:0;bottom:calc(22% - 48px);font:500 .72rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.pin b{color:var(--ink);font-weight:600}
+.about-body{grid-column:7/13}
+.about-body h2{margin-bottom:28px}
+.about-body>p{color:var(--ink-2);margin-bottom:16px;font-size:1.02rem}
+.about-body>p:first-of-type{font-size:1.2rem;line-height:1.6;color:var(--ink)}
+h3.sub{font-size:.75rem;font-family:var(--body);font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin:48px 0 18px;padding-top:18px;border-top:1px solid var(--ink)}
+.values{list-style:none}
+.values li{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.values .ic{width:44px;height:44px;border:1px solid var(--line-2);display:grid;place-items:center;color:var(--cobalt)}
+.values .ic svg{width:20px;height:20px}
+.values b{display:block;font:700 1.05rem/1.3 var(--head);margin-bottom:4px}
+.values span{color:var(--ink-2);font-size:.95rem}
+.personal{margin-top:8px}
+.personal p{color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:start}
+.faq-grid .sec-head{grid-column:1/5;display:block;position:sticky;top:120px;margin:0}
+.faq{grid-column:6/13;border-top:1px solid var(--ink)}
+details{border-bottom:1px solid var(--line-2)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 28px;gap:20px;align-items:center;padding:24px 0;font:600 1.12rem/1.4 var(--head);letter-spacing:-.01em;transition:color .2s}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--cobalt-ink)}
+summary::after{content:"+";width:28px;height:28px;border:1px solid var(--line-2);display:grid;place-items:center;font:400 1.1rem/1 var(--body);color:var(--ink);transition:transform .3s var(--ease),background .2s}
+details[open] summary::after{content:"–";background:var(--ink);color:#fff;border-color:var(--ink)}
+details p{padding:0 48px 26px 0;color:var(--ink-2)}
+details[open] p{animation:fadeup .4s var(--ease)}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:start}
+.contact-info{grid-column:1/6}
+.contact-info h2{font-size:clamp(2.4rem,4.6vw,4.25rem);letter-spacing:-.045em;margin-bottom:24px}
+.next{list-style:none;counter-reset:n;margin:36px 0 44px;border-top:1px solid var(--night-line)}
+.next li{counter-increment:n;display:grid;grid-template-columns:48px 1fr;padding:16px 0;border-bottom:1px solid var(--night-line);color:var(--night-ink)}
+.next li::before{content:"0" counter(n);font:600 .78rem/1.9 var(--body);color:#8FB0FF}
+.next b{color:#fff;font-weight:600}
+.details{display:grid}
+.details>div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--night-line);font-size:.95rem;color:#fff}
+.details>div>span:first-child{font:500 .7rem/1.9 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--night-ink)}
+.details a{color:#fff;background:linear-gradient(#fff,#fff) 0 100%/0 1px no-repeat;transition:background-size .3s var(--ease)}
+.details a:hover{background-size:100% 1px}
+form{grid-column:7/13;background:#fff;color:var(--ink);padding:clamp(24px,3.4vw,48px)}
+.night form h3{font-size:1.6rem;letter-spacing:-.025em;color:var(--ink)}
+.night form .btn-solid{background:var(--ink);color:#fff;border-color:var(--ink)}.night form .btn-solid:hover{background:var(--cobalt);border-color:var(--cobalt)}
+form .sub{color:var(--ink-2);font-size:.92rem;margin:6px 0 28px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+.field{margin-bottom:22px}
+label{display:block;font:500 .72rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:10px}
+input,select,textarea{width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--line-2);background:transparent;font-size:1rem;border-radius:0;transition:border-color .2s}
+select{appearance:none;-webkit-appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23202124' stroke-width='1.5'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") right 2px center/12px 8px no-repeat;padding-right:24px}
+input::placeholder,textarea::placeholder{color:#A2A8B2}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--cobalt);box-shadow:0 1px 0 var(--cobalt)}
+textarea{min-height:120px;resize:vertical}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+form .btn{width:100%;margin-top:8px}
+.fstatus{margin-top:14px;font-size:.92rem;min-height:1px}
+.fstatus.ok{color:#1E7A48}.fstatus.err{color:#B3261E}
+.safe{margin-top:16px;font-size:.82rem;color:var(--ink-2)}
+
+/* ---------- Footer ---------- */
+footer{background:var(--night-2);color:var(--night-ink);padding:88px 0 36px;font-size:.92rem}
+.fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:40px;padding-bottom:56px;border-bottom:1px solid var(--night-line)}
+.fcols .badge{display:inline-block;background:#fff;padding:8px 10px;margin-bottom:20px}
+.fcols .badge img{height:26px;width:auto}
+.fcols p{max-width:36ch}
+.fcols h4{font:500 .72rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:18px}
+.fcols a{display:block;padding:5px 0;transition:color .2s;word-break:break-word}
+.fcols a:hover{color:#fff}
+.fbottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:28px;font-size:.8rem}
+.mbar{display:none}
+
+/* ---------- Reveal on scroll (only when JS is running; content is never hidden without it) ---------- */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width:1180px){
+  .menu{gap:22px}
+  .brand .sep,.brand small{display:none}
+}
+@media (max-width:1060px){
+  .menu{display:none}
+  .burger{display:grid}
+  .nav.open .menu{display:flex;flex-direction:column;gap:0;position:absolute;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:8px var(--gut) 20px}
+  .nav.open .menu a{display:block;padding:16px 0;border-bottom:1px solid var(--line);font-size:.8rem}
+  .nav.open .menu a::after{display:none}
+  .hero-copy{grid-column:1/-1;padding-right:0}
+  .hero-photo{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-top:56px}
+  .proof .wrap{grid-template-columns:repeat(4,1fr)}
+  .proof .btn{grid-column:1/-1;margin:0 0 24px}
+  .ledger{grid-template-columns:1fr 1fr}
+  .led:nth-child(3){border-left:0;padding-left:0}
+  .led:nth-child(n+3){border-top:1px solid var(--line)}
+  .plans{grid-template-columns:1fr 1fr}
+  .plan:nth-child(3){border-left:0;padding-left:0}
+  .plan:nth-child(n+3){border-top:1px solid var(--line)}
+  .steps{grid-template-columns:1fr 1fr}
+  .step:nth-child(3){border-left:0;padding-left:0}
+  .step:nth-child(n+3){border-top:1px solid var(--line-2)}
+  .step h3{margin-top:32px}
+  .appr-intro{grid-column:1/-1;position:static}
+  .appr-card{grid-column:1/-1;margin-top:48px}
+  .arch-head,.arch-grid,.arch-foot{grid-column:1/-1}
+  .arch-grid{margin-top:32px}
+  .cert-mat,.cred-body{grid-column:1/-1}
+  .cred-body{margin-top:56px}
+}
+@media (max-width:900px){
+  :root{--sec:88px}
+  .sec-head h2,.sec-head .lead{grid-column:1/-1}
+  .sec-head .lead{margin-top:20px}
+  .nav{height:68px}
+  .nav>.btn{display:none}
+  .nav.open .menu{top:68px}
+  html{scroll-padding-top:76px}
+  .dash-head,.track-note{grid-column:1/-1}
+  .track-note{margin-top:32px}
+  .swipe{display:block;margin-top:10px;font:500 .72rem/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--cobalt-ink)}
+  .shot-img{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .shot-img img{min-width:680px}
+  .shot-cap{grid-template-columns:1fr;gap:8px}
+  .rev-grid{grid-template-columns:1fr;gap:72px}
+  .rcard:nth-child(2){margin-top:0}
+  .collage{grid-column:1/-1;position:relative;top:0;max-width:560px;margin-bottom:96px}
+  .about-body{grid-column:1/-1}
+  .faq-grid .sec-head{grid-column:1/-1;position:static;margin-bottom:40px}
+  .faq{grid-column:1/-1}
+  .contact-info,form{grid-column:1/-1}
+  form{margin-top:56px}
+  .fcols{grid-template-columns:1fr 1fr}
+  .fcols>div:first-child{grid-column:1/-1}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;padding:15px 8px;font:600 .78rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--ink)}
+  .mbar .a1{background:var(--ink);color:#fff}
+  .mbar .a1 .dot{width:7px;height:7px;border-radius:50%;background:var(--cobalt);box-shadow:0 0 0 3px rgba(71,123,255,.35)}
+  footer{padding-bottom:110px}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  h1{font-size:clamp(2.7rem,12.5vw,3.6rem)}
+  .status{margin-bottom:26px}
+  .hero-lead{margin-top:26px;font-size:1.05rem}
+  .cta .btn{flex:1 1 100%}
+  .hero-photo{grid-template-columns:1fr;margin-top:44px}
+  .guides .wrap{grid-template-columns:repeat(2,1fr)}
+  .guides i:nth-child(n+3){display:none}
+  .proof .wrap{grid-template-columns:1fr 1fr}
+  .stat{padding:22px 0 22px 18px}
+  .stat:nth-child(odd){border-left:0;padding-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .ledger,.plans,.steps{grid-template-columns:1fr}
+  .led,.plan,.step{border-left:0!important;padding-left:0!important;padding-right:0}
+  .led+.led,.plan+.plan,.step+.step{border-top:1px solid var(--line)}
+  .led .fig{margin:20px 0 10px}
+  .plan.main{padding:36px 20px 32px!important;margin:0 calc(var(--gut) * -1);padding-left:var(--gut)!important;padding-right:var(--gut)!important}
+  .step h3{margin-top:20px}
+  .appr-tabs button{padding:16px 14px;gap:8px}
+  .appr-tabs span{font-size:.95rem}
+  .arch-grid{grid-template-columns:1fr;gap:32px}
+  .appr-close .btn{width:100%}
+  .how-work{grid-template-columns:1fr}
+  .how-work div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+  .tools-line{grid-template-columns:1fr;gap:12px}
+  .cred dl{grid-template-columns:120px 1fr}
+  .row{grid-template-columns:1fr}
+  .details>div{grid-template-columns:1fr;gap:4px}
+  details p{padding-right:0}
+  .fcols{grid-template-columns:1fr}
+  .brand b{font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav class="wrap nav" id="nav">
+    <a href="#top" class="brand" aria-label="Marc Vicencio home">
+      <span class="badge"><img src="logo-mark.png" alt="MV logo" width="480" height="228"></span>
+      <span class="sep" aria-hidden="true"></span>
+      <span><b>Marc Vicencio</b><small>Google Ads Specialist</small></span>
+    </a>
+    <ul class="menu">
+      <li><a href="#results">Results</a></li>
+      <li><a href="#credentials">Certified</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-solid buzz"><span class="dot"></span>Connect with Marc</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="guides" aria-hidden="true"><div class="wrap"><i></i><i></i><i></i><i></i></div></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="status"><i></i>Available · Part-time, full-time or project-based</div>
+        <h1>More calls. Less <span>wasted</span> ad spend.</h1>
+        <p class="hero-lead">I'm Marc, a certified Google Ads specialist. I manage Search and Performance Max campaigns for home services, real estate, local businesses and law firms, and I show you exactly where every dollar goes.</p>
+        <div class="cta">
+          <a href="#contact" class="btn btn-solid buzz"><span class="dot"></span>Connect with Marc</a>
+          <a href="#results" class="btn btn-line">See Real Results <span class="arr" aria-hidden="true"></span></a>
+        </div>
+        <p class="micro">Prefer chat? <a class="ulink" data-wa href="https://wa.me/639055729028" target="_blank" rel="noopener">message me on WhatsApp</a>.</p>
+      </div>
+      <figure class="hero-photo">
+        <div class="frame">
+          <img src="marc.jpg" alt="Marc Ismael Vicencio, Google Ads Specialist" width="1086" height="1357" fetchpriority="high">
+          <span class="cross tl" aria-hidden="true"></span><span class="cross br" aria-hidden="true"></span>
+        </div>
+        <a class="sig" href="https://skillshop.credential.net/2fe1a651-1367-45e3-a2da-9334382fc461" target="_blank" rel="noopener" aria-label="Verify Google Ads Search certification">
+          <img src="google-ads-badge.png" alt="Google Ads Search Certified badge" width="400" height="400"><div><b>Google Ads Search</b><span class="yr">Certified 2025–2026</span></div><small>Verify ↗</small>
+        </a>
+      </figure>
+    </div>
+    <!-- PROOF BAR -->
+    <div class="proof">
+      <div class="wrap">
+        <div class="stat"><b>60+</b><span>Accounts managed</span></div>
+        <div class="stat"><b>3+ yrs</b><span>Running Google Ads</span></div>
+        <div class="stat"><b>8+</b><span>Industries served</span></div>
+        <div class="stat"><b>24h</b><span>Usual reply time</span></div>
+        <a href="#contact" class="btn btn-line">Connect <span class="arr" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="idx"><span class="n" data-n="01" aria-hidden="true"></span><span class="rule" aria-hidden="true"></span><span class="eyebrow">Proof, not promises</span></div>
+        <h2>Real numbers from live accounts</h2>
+        <p class="lead">Every figure comes straight from a live Google Ads account, and I'm happy to walk you through them on a call.</p>
+      </div>
+      <div class="ledger rv">
+        <div class="led"><span class="ind">Home services</span><b class="fig">117+</b><div class="what">Conversions at $28.12 each</div><p>Tight cost control and optimized bidding.</p></div>
+        <div class="led"><span class="ind">Limousine service</span><b class="fig">$14.33</b><div class="what">Cost per conversion, 54 total</div><p>Sharper search targeting and higher impression share.</p></div>
+        <div class="led"><span class="ind">Booking-based business</span><b class="fig">28+</b><div class="what">Tracked bookings</div><p>Budget moved to what worked, with bookings tracked end to end.</p></div>
+        <div class="led"><span class="ind">Legal (high-CPC)</span><b class="fig">19.44%</b><div class="what">Conversion rate</div><p>Qualified leads in an expensive market at a lower cost per acquisition.</p></div>
+      </div>
+
+      <div class="dash-intro rv">
+        <div class="dash-head"><h3>Straight from the dashboard</h3><p>Unedited Google Ads screenshots from two accounts I manage, last 30 days.</p><span class="swipe">Swipe the screenshots to see all numbers →</span></div>
+        <div class="track-note"><span class="ti" aria-hidden="true">✓</span><div><b>The right conversions, tracked correctly</b><p>A conversion here means a real lead or booking for the business, not a page view or a button click. Before I trust any number, I check that the account is tracking the right conversion action and counting it correctly, so the results you see are real results.</p></div></div>
+      </div>
+      <div class="dash">
+        <figure class="shot rv">
+          <a class="shot-img" href="results-account-1.jpg" target="_blank" rel="noopener"><img src="results-account-1.jpg" alt="Google Ads dashboard: 11.80% CTR, $1.19 average CPC, $16,752 conversion value, 18 conversions, $37.34 cost per conversion, $448.09 cost" width="2000" height="322" loading="lazy" decoding="async"></a>
+          <figcaption class="shot-cap">
+            <span class="big">37x</span>
+            <div><b>$16,752 in conversion value from $448 in ad spend</b><span>18 conversions at $37.34 each, with an 11.8% click-through rate.</span></div>
+            <span class="verified">✓ Live account · Verified tracking</span>
+          </figcaption>
+        </figure>
+        <figure class="shot rv">
+          <a class="shot-img" href="results-account-2.jpg" target="_blank" rel="noopener"><img src="results-account-2.jpg" alt="Google Ads dashboard: 11.09% CTR, $0.90 average CPC, 18,663.75 conversion value, 155.97 conversions, $14.23 cost per conversion, $2,220.08 cost" width="2000" height="316" loading="lazy" decoding="async"></a>
+          <figcaption class="shot-cap">
+            <span class="big">156</span>
+            <div><b>Conversions at $14.23 each in 30 days</b><span>$18,663 in conversion value from $2,220 in ad spend, about 8x the spend, at a $0.90 average CPC.</span></div>
+            <span class="verified">✓ Live account · Verified tracking</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <section class="soft" id="credentials">
+    <div class="wrap cred">
+      <div class="cert-mat rv">
+        <a class="cert-img" href="https://skillshop.credential.net/2fe1a651-1367-45e3-a2da-9334382fc461" target="_blank" rel="noopener" aria-label="View certificate on Google Skillshop"><img src="google-ads-certificate.png" alt="Google Ads Search Certification certificate for Marc Ismael Vicencio" width="742" height="575" loading="lazy" decoding="async"></a>
+        <span class="cross tl" aria-hidden="true"></span><span class="cross br" aria-hidden="true"></span>
+      </div>
+      <div class="cred-body rv">
+        <img class="badge-lg" src="google-ads-badge.png" alt="Google Ads Search Certified badge" width="400" height="400" loading="lazy">
+        <div class="idx"><span class="n" data-n="02" aria-hidden="true"></span><span class="rule" aria-hidden="true"></span><span class="eyebrow">Verified credential</span></div>
+        <h2>Certified by Google</h2>
+        <p class="lead">I passed Google's official Google Ads Search certification. Don't take my word for it: the certificate is public and you can check it yourself.</p>
+        <dl>
+          <dt>Certification</dt><dd>Google Ads Search</dd>
+          <dt>Issued</dt><dd>December 26, 2025</dd>
+          <dt>Credential ID</dt><dd>170218879</dd>
+        </dl>
+        <a class="btn btn-solid" href="https://skillshop.credential.net/2fe1a651-1367-45e3-a2da-9334382fc461" target="_blank" rel="noopener">Verify on Google Skillshop ↗</a>
+        <div class="find-me"><span>You can also find me on</span><a class="ulink" href="https://www.upwork.com/freelancers/marcismaelv" target="_blank" rel="noopener">Upwork ↗</a><a class="ulink" href="https://www.linkedin.com/in/marc-ismael-vicencio-30a079366" target="_blank" rel="noopener">LinkedIn ↗</a><a class="ulink" href="https://www.onlinejobs.ph/jobseekers/info/1940837" target="_blank" rel="noopener">OnlineJobs.ph ↗</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section id="approach">
+    <div class="wrap appr">
+      <div class="appr-intro rv">
+        <div class="idx"><span class="n" data-n="03" aria-hidden="true"></span><span class="rule" aria-hidden="true"></span><span class="eyebrow">My approach</span></div>
+        <h2>Every Google Ads strategy starts with understanding the business</h2>
+        <p class="lead">Whether you're already running Google Ads or preparing to launch your first campaign, I start with research. I examine the business, understand the market, evaluate the competition, and build a strategy around what the business actually needs.</p>
+        <ol class="appr-flow" aria-label="How I work">
+          <li><span>1</span><b>Understand the business</b></li>
+          <li><span>2</span><b>Evaluate the opportunity</b></li>
+          <li><span>3</span><b>Build the strategy</b></li>
+        </ol>
+        <p class="appr-pick">Two starting points, depending on where you are today. Choose yours<span class="arr" aria-hidden="true"></span></p>
+      </div>
+
+      <div class="appr-card rv">
+        <div class="appr-tabs" role="tablist" aria-label="Choose your starting point">
+          <button type="button" role="tab" id="tab-review" aria-controls="panel-review" aria-selected="true"><em>01</em><span>Performance Review<small>Already running Google Ads</small></span></button>
+          <button type="button" role="tab" id="tab-new" aria-controls="panel-new" aria-selected="false" tabindex="-1"><em>02</em><span>Research &amp; Strategy<small>New to Google Ads</small></span></button>
+        </div>
+        <div class="appr-panel" role="tabpanel" id="panel-review" aria-labelledby="tab-review">
+          <span class="kicker">01 — Existing Google Ads accounts</span>
+          <h3>Comprehensive Performance Review</h3>
+          <p>A comprehensive performance review, regardless of current results. I examine campaign structure, budgets, targeting, keywords, search terms, bidding strategies, and conversion tracking to identify what's working and what needs improvement.</p>
+          <span class="label">Areas covered</span>
+          <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Campaign structure and settings</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Budget allocation and bidding strategies</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Keyword and search term analysis</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Conversion tracking and lead measurement</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Performance gaps and growth opportunities</span></li></ul>
+          <p class="appr-why"><b>Why every account gets reviewed:</b> the goal is to understand the account's current condition before making optimization decisions. Even accounts that are performing well get a review, to find opportunities and prevent inefficiencies.</p>
+        </div>
+        <div class="appr-panel" role="tabpanel" id="panel-new" aria-labelledby="tab-new" hidden>
+          <span class="kicker">02 — New Google Ads campaigns</span>
+          <h3>In-Depth Research and Strategy Development</h3>
+          <p>In-depth business and market research before launch. I study your services, business model, target customers, competitors, keyword demand, search intent, and estimated costs before developing the campaign structure and advertising strategy.</p>
+          <span class="label">Areas covered</span>
+          <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Business model, services and value proposition</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Market demand and customer search behavior</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Competitor research and advertising analysis</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Keyword research, search intent and estimated CPC</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Campaign architecture and launch strategy</span></li></ul>
+          <p class="appr-why"><b>The objective:</b> understand what the business sells, how it generates revenue, which services are most valuable, who its customers are, and what makes its offering competitive.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="arch rv">
+        <div class="arch-head">
+          <span class="kicker">Part of every new campaign build</span>
+          <h3>Campaign architecture comes from the research, not a template</h3>
+          <p>There is no one-size-fits-all account structure. How campaigns are split depends on the business, its market and its advertising goals.</p>
+        </div>
+        <div class="arch-grid">
+          <div>
+            <span class="label">Possible campaign segmentation</span>
+            <div class="arch-chips"><span>Brand</span><span>Non-brand</span><span>Competitor</span><span>Local &amp; geographic</span><span class="more">Other types, based on the business and its goals</span></div>
+          </div>
+          <div>
+            <span class="label">Every keyword is evaluated on</span>
+            <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Search volume and demand</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Search intent and commercial relevance</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Estimated cost-per-click</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Keyword competition</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Geographic relevance</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Potential to attract qualified leads</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Whether it's realistic within your budget</span></li></ul>
+          </div>
+        </div>
+        <p class="arch-foot">The final campaign architecture, ad groups, keyword targeting and budget allocation are built from these findings.</p>
+      </div>
+
+      <div class="appr-close rv">
+        <p>Research first. Strategy second. <span>Execution with purpose.</span></p>
+        <a href="#contact" class="btn btn-solid buzz"><span class="dot"></span>Let's Discuss Your Google Ads</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="soft" id="process">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="idx"><span class="n" data-n="04" aria-hidden="true"></span><span class="rule" aria-hidden="true"></span><span class="eyebrow">How it works</span></div>
+        <h2>No surprises, from first message to results</h2>
+      </div>
+      <div class="steps rv">
+        <div class="step"><span class="when">Step 1</span><h3>Connect</h3><p>Send the form or a WhatsApp message. I usually reply within 24 hours.</p></div>
+        <div class="step"><span class="when">Step 2</span><h3>Discovery call</h3><p>We talk about your business, goals and budget, and agree on scope and pricing.</p></div>
+        <div class="step"><span class="when">Step 3</span><h3>Review &amp; launch</h3><p>A deep account review, then tracking fixes and campaigns built around how your customers search.</p></div>
+        <div class="step"><span class="when">Ongoing</span><h3>Clear reporting</h3><p>Daily monitoring and plain-English updates: what we spent, what came in and what's next.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="idx"><span class="n" data-n="05" aria-hidden="true"></span><span class="rule" aria-hidden="true"></span><span class="eyebrow">Services</span></div>
+        <h2>Ways we can work together</h2>
+        <p class="lead">Google Ads first, with SEO and website advice when you need it. Every business is different, so we agree on pricing on a call once I know what you need.</p>
+      </div>
+      <div class="plans rv">
+        <div class="plan">
+          <h3>Account Audit</h3>
+          <p class="d">A one-time, in-depth review of your Google Ads account.</p>
+          <ul><li>Wasted spend and structure issues</li><li>Conversion tracking check</li><li>Missed keyword opportunities</li><li>Prioritized action plan</li></ul>
+          <a href="#contact" data-service="Google Ads account audit" class="btn btn-line">Discuss an Audit</a>
+        </div>
+        <div class="plan main">
+          <h3>Ongoing Management</h3>
+          <p class="d">For businesses already running ads that want better results.</p>
+          <ul><li>Search &amp; Performance Max</li><li>Daily monitoring &amp; bid changes</li><li>Search terms &amp; negatives</li><li>Budget pacing</li><li>Clear, honest reporting</li></ul>
+          <a href="#contact" data-service="Ongoing campaign management" class="btn btn-solid">Get Started</a>
+        </div>
+        <div class="plan">
+          <h3>Setup &amp; Tracking</h3>
+          <p class="d">A clean campaign build with tracking you can trust.</p>
+          <ul><li>Keyword &amp; competitor research</li><li>Campaign structure &amp; ads</li><li>GA4 + Google Tag Manager</li><li>Call, form &amp; booking tracking</li></ul>
+          <a href="#contact" data-service="New campaign setup" class="btn btn-line">Ask About Setup</a>
+        </div>
+        <div class="plan">
+          <h3>SEO &amp; Website Fixes</h3>
+          <p class="d">I review your website and show you exactly what to fix and where.</p>
+          <p class="note">Recommendations only. Your team or developer makes the changes.</p>
+          <ul><li>Page speed &amp; Core Web Vitals</li><li>On-page SEO: titles, headings, meta</li><li>Landing page &amp; conversion issues</li><li>Clear, prioritized fix list</li></ul>
+          <a href="#contact" data-service="SEO / website optimization suggestions" class="btn btn-line">Ask About SEO</a>
+        </div>
+      </div>
+      <div class="how-work rv">
+        <div><span>Work type</span><b>Part-time, full-time or project-based</b></div>
+        <div><span>Hours</span><b>US Eastern (EST), 2–4h live overlap</b></div>
+        <div><span>Communication</span><b>English on calls, chat &amp; email</b></div>
+      </div>
+      <div class="tools-line"><span class="tl">Tools I use</span><div class="chips"><span>Google Ads</span><span>Ads Editor</span><span>GA4</span><span>Tag Manager</span><span>Keyword Planner</span><span>SpyFu</span><span>Google Trends</span><span>Claude</span><span>ChatGPT</span></div></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="soft" id="reviews">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="idx"><span class="n" data-n="06" aria-hidden="true"></span><span class="rule" aria-hidden="true"></span><span class="eyebrow">In their own words</span></div>
+        <h2>Hear it from the people I work with</h2>
+        <p class="lead">Business owners and partners, in their own words, on what it's like working with me.</p>
+      </div>
+      <div class="rev-grid">
+        <article class="rcard rv">
+          <div class="vcard">
+            <div class="v"><video src="review-avi-triskliving.mp4" preload="none" playsinline aria-label="Video review from Avi, TriskLiving Apartments"></video><button class="play" type="button" aria-label="Play Avi's video review"><span class="pk">Client video review</span><span class="pi" aria-hidden="true">&#9654;</span><b>Watch Avi's review</b><small>Play video</small></button></div>
+            <div class="meta"><b>Client video review</b><span>0:30</span></div>
+          </div>
+          <div class="who"><svg class="clogo" viewBox="0 0 48 48" role="img" aria-label="TriskLiving Apartments logo"><circle cx="24" cy="24" r="23" fill="#fbfcf7"/><circle cx="24" cy="24" r="17" fill="none" stroke="#ca5746" stroke-width="2.4"/><text x="24" y="30.5" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="19" fill="#3f503d">T</text></svg><div><b>Avi</b><span>TriskLiving Apartments</span></div></div>
+          <p class="who-desc">Avi is one of the people behind TriskLiving Apartments, a New Jersey-based rental business helping people find their next home.</p>
+        </article>
+        <article class="rcard rv">
+          <div class="vcard">
+            <div class="v"><div class="play soon" role="img" aria-label="Andre's video review is coming soon"><span class="pk">Video review</span><span class="pi" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Coming soon</b><small>Andre's review is on the way</small></div></div>
+            <div class="meta"><b>Video review</b><span>Coming soon</span></div>
+          </div>
+          <div class="who"><span class="blogo"><img src="saltwater-logo.png" alt="Saltwater Marketing logo" width="107" height="74" loading="lazy" decoding="async"></span><div><b>Andre</b><span>Saltwater Marketing Agency</span></div></div>
+          <p class="who-desc">Andre is the CEO of Saltwater Marketing, a New Orleans, Louisiana-based digital marketing agency specializing in helping tour operators and charter fishing businesses grow through online advertising and digital marketing.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about">
+      <div class="collage rv">
+        <img class="main" src="marc-cafe.jpg" alt="Marc Vicencio smiling at a cafe" width="1000" height="1198" loading="lazy" decoding="async">
+        <img class="side" src="marc-outdoors.jpg" alt="Marc Vicencio at a mountain viewpoint in the Philippines" width="1000" height="1408" loading="lazy" decoding="async">
+        <span class="pin">Based in the <b>Philippines</b></span>
+      </div>
+      <div class="about-body rv">
+        <div class="idx"><span class="n" data-n="07" aria-hidden="true"></span><span class="rule" aria-hidden="true"></span><span class="eyebrow">About Marc</span></div>
+        <h2>The person behind your ads</h2>
+        <p>I'm Marc, a 26-year-old Google Ads specialist from the Philippines. Today I'm a Senior Digital Marketing Specialist at Saltwater Agency, managing up to 60+ accounts for service-based businesses.</p>
+
+        <h3 class="sub">Where I learned to lead</h3>
+        <p>Before ads, I was a Team Leader at Asurion, responsible for 18 support experts. We had daily, weekly and monthly targets, and when the team fell short, that was on me. So I dug into the numbers (handle time, customer satisfaction and sales) to find out why, ran daily huddles, coached people one on one and gave honest feedback so everyone knew exactly where they stood.</p>
+        <p>Leading people taught me that results come from owning the outcome, not from making excuses. I bring that same mindset to every account I manage.</p>
+
+        <h3 class="sub">What that means for you</h3>
+        <ul class="values">
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b>Full accountability</b><span>Your account is my responsibility. If something isn't working, you'll hear it from me first, with the reason and the fix.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><div><b>Real effort, every day</b><span>I treat your budget like my own money and check the numbers daily, not once a month.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><b>Clear and concise</b><span>Short updates in plain English. You always know what we spent, what came in and what's next.</span></div></li>
+        </ul>
+
+        <div class="personal">
+          <h3 class="sub">Outside of work</h3>
+          <p>I'm the second child in my family, and I'm working hard to build a successful life, not just for myself but for the people I love. On my days off, I'm usually traveling or relaxing at a coffee shop, which is where the photos here were taken.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="soft" id="faq">
+    <div class="wrap faq-grid">
+      <div class="sec-head rv">
+        <div class="idx"><span class="n" data-n="08" aria-hidden="true"></span><span class="rule" aria-hidden="true"></span><span class="eyebrow">FAQ</span></div>
+        <h2>Questions clients ask first</h2>
+      </div>
+      <div class="faq rv">
+        <details open><summary>How much do you charge?</summary><p>It depends on the account and the type of work, so I share pricing on a call once I understand your goals.</p></details>
+        <details><summary>How much should I spend on ads?</summary><p>It depends on your market and service area. On our call and in my account review, I'll give you a realistic starting budget based on what your competitors are bidding.</p></details>
+        <details><summary>Do I need to give you my password?</summary><p>No. You invite me to your Google Ads account by email, and you can remove my access at any time.</p></details>
+        <details><summary>How soon will I see results?</summary><p>Quick fixes like tracking and wasted spend can help right away. Steady, reliable results take some weeks of data, and I'll give you a realistic timeline once I've reviewed your account.</p></details>
+        <details><summary>You're in the Philippines. Is that a problem?</summary><p>Not at all. I work US Eastern (EST) hours with 2–4 hours of live overlap, so we can talk during your business day. I usually reply within 24 hours.</p></details>
+        <details><summary>Can I hire you part-time or full-time?</summary><p>Yes. I'm open to part-time, full-time or project-based work, for businesses and agencies. We can talk through what fits on a call.</p></details>
+        <details><summary>Do you do SEO too?</summary><p>Yes, as recommendations. I review your website for speed, on-page SEO and conversion issues, then give you a clear list of what to fix and where. Your team or developer makes the changes.</p></details>
+        <details><summary>Do you work with agencies?</summary><p>Yes. I can manage or audit Google Ads accounts for agencies that need a reliable specialist.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="night" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-info rv">
+        <div class="idx"><span class="n" data-n="09" aria-hidden="true"></span><span class="rule" aria-hidden="true"></span><span class="eyebrow">Get started</span></div>
+        <h2>Connect with Marc</h2>
+        <p class="lead">Tell me a little about your business or role. Here's what happens next:</p>
+        <ol class="next">
+          <li><span><b>I reply within 24 hours</b>, usually sooner.</span></li>
+          <li><span><b>We have a short call</b> about your goals, scope and pricing.</span></li>
+          <li><span><b>I review your account</b> and share a clear plan.</span></li>
+        </ol>
+        <div class="details">
+          <div><span>WhatsApp</span><a data-wa href="https://wa.me/639055729028" target="_blank" rel="noopener">+63 905 572 9028</a></div>
+          <div><span>Email</span><a href="mailto:marcismael.vicencio@outlook.com">marcismael.vicencio<wbr>@outlook.com</a></div>
+          <div><span>Hours</span>US Eastern (EST), 2–4h live overlap</div>
+          <div><span>Profiles</span><span><a href="https://www.upwork.com/freelancers/marcismaelv" target="_blank" rel="noopener">Upwork</a> · <a href="https://www.linkedin.com/in/marc-ismael-vicencio-30a079366" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.onlinejobs.ph/jobseekers/info/1940837" target="_blank" rel="noopener">OnlineJobs.ph</a></span></div>
+        </div>
+      </div>
+      <form id="contact-form" class="rv" novalidate>
+        <h3>Send me a message</h3>
+        <p class="sub">Takes about a minute.</p>
+        <div class="row">
+          <div class="field"><label for="name">Name *</label><input id="name" name="name" required autocomplete="name" placeholder="Jane Smith"></div>
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="jane@company.com"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="business">Website</label><input id="business" name="business" placeholder="yourbusiness.com"></div>
+          <div class="field"><label for="budget">Monthly ad budget</label><select id="budget" name="budget"><option value="">Select one</option><option>Not running ads yet</option><option>Under $1,000</option><option>$1,000 – $3,000</option><option>$3,000 – $10,000</option><option>$10,000+</option></select></div>
+        </div>
+        <div class="field"><label for="service">What do you need help with?</label><select id="service" name="service"><option>Ongoing campaign management</option><option>New campaign setup</option><option>Google Ads account audit</option><option>Conversion tracking (GA4 / GTM)</option><option>SEO / website optimization suggestions</option><option>Part-time or full-time role</option><option>Something else</option></select></div>
+        <div class="field"><label for="message">Message *</label><textarea id="message" name="message" required placeholder="e.g. We spend $2k a month but the phone isn't ringing."></textarea></div>
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-solid" type="submit" id="submit-btn"><span>Send Message</span></button>
+        <div class="fstatus" id="form-status" role="status" aria-live="polite"></div>
+        <p class="safe">🔒 Your details are only used to reply to you. No spam, ever.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div><span class="badge"><img src="logo-mark.png" alt="MV logo" width="480" height="228"></span><p>Google Ads management for local service businesses. Based in the Philippines, working with clients worldwide.</p></div>
+      <div><h4>Services</h4><a href="#services">Ongoing Management</a><a href="#services">Setup &amp; Tracking</a><a href="#services">Account Audit</a><a href="#services">SEO &amp; Website Fixes</a></div>
+      <div><h4>More</h4><a href="https://skillshop.credential.net/2fe1a651-1367-45e3-a2da-9334382fc461" target="_blank" rel="noopener">Google certification</a><a href="#results">Results</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></div>
+      <div><h4>Contact</h4><a data-wa href="https://wa.me/639055729028" target="_blank" rel="noopener">WhatsApp +63 905 572 9028</a><a href="mailto:marcismael.vicencio@outlook.com">marcismael.vicencio@outlook.com</a><a href="https://www.upwork.com/freelancers/marcismaelv" target="_blank" rel="noopener">Upwork</a><a href="https://www.linkedin.com/in/marc-ismael-vicencio-30a079366" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.onlinejobs.ph/jobseekers/info/1940837" target="_blank" rel="noopener">OnlineJobs.ph</a></div>
+    </div>
+    <div class="fbottom"><span>&copy; <span id="year">2026</span> Marc Ismael Vicencio. All rights reserved.</span><span>Google Ads Search Certified 2025–2026</span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="a1 buzz" href="#contact"><span class="dot"></span>Connect</a><a class="a2" data-wa href="https://wa.me/639055729028?text=Hi%20Marc%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20Google%20Ads." target="_blank" rel="noopener">WhatsApp</a></div>
+<script>
+  // ---- SETTINGS: Web3Forms access key (free at web3forms.com; messages go to the email you sign up with) ----
+  const FORM_KEY = "2e8d8e9d-bd75-4b6c-a74f-3b6eda5a1214";
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Reveal sections as they scroll into view (never hides content if this script fails)
+  const rv = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    rv.forEach(el => io.observe(el));
+  } else { rv.forEach(el => el.classList.add('in')); }
+
+  // Header: hairline shadow once scrolled; highlight the section in view
+  const head = document.querySelector('header.top');
+  const onScroll = () => head.classList.toggle('scrolled', scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  const links = [...document.querySelectorAll('.menu a')];
+  if ('IntersectionObserver' in window) {
+    const so = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    links.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) so.observe(s); });
+  }
+
+  // Video reviews: big play button, and only one video plays at a time
+  document.querySelectorAll('.vcard .v').forEach(box => {
+    const v = box.querySelector('video'), b = box.querySelector('.play');
+    if (!v || !b) return;
+    b.addEventListener('click', () => { v.controls = true; v.play(); });
+    v.addEventListener('play', () => {
+      box.classList.add('playing');
+      document.querySelectorAll('.vcard video').forEach(o => { if (o !== v) o.pause(); });
+    });
+  });
+
+  // Mobile menu
+  const nav = document.getElementById('nav'), burger = nav.querySelector('.burger');
+  burger.addEventListener('click', () => { const o = nav.classList.toggle('open'); burger.setAttribute('aria-expanded', o); burger.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); });
+  document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); burger.setAttribute('aria-expanded', false); burger.setAttribute('aria-label', 'Open menu'); }));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { nav.classList.remove('open'); burger.setAttribute('aria-expanded', false); burger.focus(); } });
+
+  // Approach tabs
+  const apprTabs = document.querySelectorAll('.appr-tabs [role=tab]');
+  apprTabs.forEach((t, i) => {
+    const pick = () => apprTabs.forEach(o => { const on = o === t; o.setAttribute('aria-selected', on); o.tabIndex = on ? 0 : -1; document.getElementById(o.getAttribute('aria-controls')).hidden = !on; });
+    t.addEventListener('click', pick);
+    t.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = apprTabs[(i + (e.key === 'ArrowRight' ? 1 : apprTabs.length - 1)) % apprTabs.length]; n.focus(); n.click(); } });
+  });
+
+  // Service buttons pre-fill the "What do you need help with?" field
+  document.querySelectorAll('a[data-service]').forEach(a => a.addEventListener('click', () => {
+    const sel = document.getElementById('service');
+    [...sel.options].forEach(o => { if (o.text === a.dataset.service) sel.value = o.value; });
+  }));
+
+  // WhatsApp: open the WhatsApp app directly on phones, fall back to wa.me
+  const WA_PHONE = "639055729028";
+  const WA_TEXT = "Hi Marc, I saw your website and I'd like to talk about Google Ads.";
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  document.querySelectorAll('a[data-wa]').forEach(a => {
+    a.addEventListener('click', e => {
+      if (!isMobile) return; // desktop: wa.me offers "Open WhatsApp" for the desktop app or WhatsApp Web
+      e.preventDefault();
+      const fallback = setTimeout(() => { window.location.href = 'https://wa.me/' + WA_PHONE + '?text=' + encodeURIComponent(WA_TEXT); }, 1500);
+      window.addEventListener('pagehide', () => clearTimeout(fallback), { once: true });
+      document.addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(fallback); }, { once: true });
+      window.location.href = 'whatsapp://send?phone=' + WA_PHONE + '&text=' + encodeURIComponent(WA_TEXT);
+    });
+  });
+
+  // Contact form -> Web3Forms (free, fast, no backend needed)
+  const form = document.getElementById('contact-form');
+  const statusEl = document.getElementById('form-status');
+  const btn = document.getElementById('submit-btn');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    statusEl.className = 'fstatus';
+    if (!form.checkValidity()) {
+      statusEl.textContent = 'Please fill in your name, a valid email and a message.';
+      statusEl.className = 'fstatus err';
+      return;
+    }
+    const data = Object.fromEntries(new FormData(form).entries());
+    if (data._honey) return; // spam bot
+    delete data._honey;
+    const payload = Object.assign({
+      access_key: FORM_KEY,
+      subject: 'New website inquiry from ' + data.name,
+      from_name: 'Marc Vicencio Website',
+      replyto: data.email,
+      botcheck: ''
+    }, data);
+    btn.disabled = true; btn.firstChild.textContent = 'Sending...';
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 10000); // never hang longer than 10s
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload),
+        signal: ctrl.signal
+      });
+      clearTimeout(timer);
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || !out.success) throw new Error(out.message || 'Send failed');
+      form.reset();
+      statusEl.textContent = "Thanks! Your message was sent. Redirecting...";
+      statusEl.className = 'fstatus ok';
+      // Send visitors to the thank-you page (also used as the conversion URL for GA4 / Google Ads)
+      try { sessionStorage.setItem('mv_sent_name', (data.name || '').split(' ')[0]); } catch (e) {}
+      window.location.href = '/thank-you';
+      return;
+    } catch (err) {
+      statusEl.innerHTML = 'Sorry, your message couldn\'t be sent right now. Please <a href="https://wa.me/639055729028" style="text-decoration:underline">message me on WhatsApp</a> or email <a href="mailto:marcismael.vicencio@outlook.com" style="text-decoration:underline">marcismael.vicencio@outlook.com</a>.';
+      console.error('Contact form error:', err);
+      statusEl.className = 'fstatus err';
+    } finally {
+      btn.disabled = false; btn.firstChild.textContent = 'Send Message';
+    }
+  });
+</script>
+</body>
+</html>
