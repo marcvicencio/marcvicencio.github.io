@@ -127,6 +127,64 @@
   .checks li{display:flex;gap:12px;align-items:flex-start;color:#e3e9f2}
   .checks li::before{content:"✓";color:var(--orange);font-weight:800}
 
+  /* Approach: two starting points */
+  .appr{align-items:start}
+  .appr-flow{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+  .appr-flow li{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-top:3px solid var(--orange);border-radius:6px;padding:14px 14px 16px}
+  .appr-flow span{display:block;font-family:var(--head);font-size:1.7rem;line-height:1;color:var(--orange)}
+  .appr-flow b{display:block;margin-top:6px;font-size:.95rem;line-height:1.3}
+  .appr-pick{margin-top:26px;color:var(--sky);font-weight:600}
+  .appr-pick .arr::after{content:" →"}
+  .appr-tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--navy-3)}
+  .appr-tabs button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:12px;align-items:center;padding:16px 20px;color:#c9d6e8;border-bottom:4px solid transparent;transition:background .15s,color .15s}
+  .appr-tabs button:hover{background:rgba(255,255,255,.06);color:#fff}
+  .appr-tabs button:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
+  .appr-tabs button[aria-selected="true"]{background:#fff;color:var(--ink);border-bottom-color:var(--orange)}
+  .appr-tabs em{font-style:normal;font-family:var(--head);font-size:1.9rem;line-height:1;color:var(--orange)}
+  .appr-tabs span{font-family:var(--head);font-size:1.2rem;text-transform:uppercase;line-height:1.1}
+  .appr-tabs small{display:block;font-family:var(--body);text-transform:none;font-size:.8rem;font-weight:600;opacity:.8;margin-top:3px}
+  .appr-panel{padding:26px 26px 28px}
+  .appr-kicker{display:block;font-weight:700;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+  .appr-panel h3{font-size:1.75rem;margin:6px 0 10px}
+  .appr-panel>p{color:var(--ink-2);font-size:.98rem}
+  .appr-label{display:block;font-weight:700;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin:20px 0 10px}
+  .appr-card .appr-list,.arch-list{list-style:none;padding:0;display:grid;gap:9px}
+  .appr-card .appr-list li,.arch-list li{display:flex;gap:10px;align-items:flex-start;padding:0;border:0;font-size:.96rem}
+  .appr-list svg,.arch-list svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--green)}
+  .appr-why{margin-top:20px;background:#fff6ec;border-left:4px solid var(--orange);border-radius:4px;padding:14px 16px;font-size:.92rem;color:var(--ink-2)}
+  .appr-why b{color:var(--ink)}
+  .arch{margin-top:56px;background:var(--navy-2);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:34px}
+  .arch .appr-kicker{color:var(--sky)}
+  .arch-head h3{font-size:1.9rem;margin:6px 0 8px}
+  .arch-head p{color:#d6deea;max-width:680px}
+  .arch-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:36px;margin-top:8px}
+  .arch .appr-label{color:#9fb3cc}
+  .arch-chips{display:flex;flex-wrap:wrap;gap:8px}
+  .arch-chips span{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-weight:700;font-size:.9rem}
+  .arch-chips .more{border-style:dashed;font-weight:600;color:#c9d6e8}
+  .arch-list{display:block;columns:2;column-gap:28px}
+  .arch-list li{break-inside:avoid;margin-bottom:10px}
+  .arch-list li{color:#e3e9f2}
+  .arch-list svg{color:var(--orange)}
+  .arch-foot{margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);color:#d6deea;font-weight:600}
+  .appr-close{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:40px}
+  .appr-close p{font-family:var(--head);font-size:clamp(1.6rem,3vw,2.2rem);text-transform:uppercase;line-height:1.1}
+  .appr-close p span{color:var(--orange)}
+  @media (max-width:900px){
+    .appr-flow{grid-template-columns:1fr}
+    .appr-flow li{display:flex;gap:12px;align-items:center;padding:12px 14px}
+    .appr-flow b{margin-top:0}
+    .appr-tabs button{padding:14px 12px;gap:8px}
+    .appr-tabs em{font-size:1.5rem}
+    .appr-tabs span{font-size:1rem}
+    .appr-panel{padding:22px 20px 24px}
+    .arch{padding:24px 20px;margin-top:40px}
+    .arch-grid{grid-template-columns:1fr}
+    .arch-list{columns:1}
+    .appr-pick .arr::after{content:" ↓"}
+    .appr-close .btn{width:100%}
+  }
+
   /* Process */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px;counter-reset:s}
   .step{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px;position:relative}
@@ -450,28 +508,66 @@
 
   <!-- HOW I REVIEW AN ACCOUNT -->
   <section class="dark" id="approach">
-    <div class="wrap audit">
-      <div>
+    <div class="wrap audit appr">
+      <div class="appr-intro">
         <span class="eyebrow"><span class="bars"><i></i><i></i><i></i></span>My approach</span>
-        <h2>Every account starts with a deep review</h2>
-        <p class="lead">Before changing anything, I go through your Google Ads account line by line and tell you, in plain English, what's working and what's wasting money.</p>
-        <ul class="checks">
-          <li>Where your budget is being wasted, in dollars</li>
-          <li>Whether your calls, forms and bookings are tracked correctly</li>
-          <li>Keywords and search terms to cut or add</li>
-          <li>The changes I'd make first, ranked by impact</li>
-        </ul>
-        <div class="cta"><a href="#contact" class="btn btn-o buzz"><span class="dot"></span>Connect with Marc</a></div>
+        <h2>Every Google Ads strategy starts with understanding the business</h2>
+        <p class="lead">Whether you're already running Google Ads or preparing to launch your first campaign, I start with research. I examine the business, understand the market, evaluate the competition, and build a strategy around what the business actually needs.</p>
+        <ol class="appr-flow" aria-label="How I work">
+          <li><span>1</span><b>Understand the business</b></li>
+          <li><span>2</span><b>Evaluate the opportunity</b></li>
+          <li><span>3</span><b>Build the strategy</b></li>
+        </ol>
+        <p class="appr-pick">Two starting points, depending on where you are today. Choose yours<span class="arr" aria-hidden="true"></span></p>
       </div>
-      <div class="report">
-        <div class="top"><b>Account Review</b><span>Sample · example findings</span></div>
-        <ul>
-          <li><span class="dot r">!</span><div>Broad match keywords with no negatives<small>Search terms unrelated to your services are using budget</small></div><span class="tagp r">High impact</span></li>
-          <li><span class="dot r">!</span><div>Phone calls not tracked as conversions<small>Google is optimizing toward form fills only</small></div><span class="tagp r">High impact</span></li>
-          <li><span class="dot y">~</span><div>Ads running 24/7 with no schedule<small>Spend outside business hours rarely converts for service businesses</small></div><span class="tagp y">Medium</span></li>
-          <li><span class="dot g">✓</span><div>Location targeting set correctly<small>Ads only show in your service area</small></div><span class="tagp g">Good</span></li>
-        </ul>
-        <p class="samplenote">Illustration of the review format. Your review covers your own account.</p>
+
+      <div class="report appr-card">
+        <div class="appr-tabs" role="tablist" aria-label="Choose your starting point">
+          <button type="button" role="tab" id="tab-review" aria-controls="panel-review" aria-selected="true"><em>01</em><span>Performance Review<small>Already running Google Ads</small></span></button>
+          <button type="button" role="tab" id="tab-new" aria-controls="panel-new" aria-selected="false" tabindex="-1"><em>02</em><span>Research &amp; Strategy<small>New to Google Ads</small></span></button>
+        </div>
+        <div class="appr-panel" role="tabpanel" id="panel-review" aria-labelledby="tab-review">
+          <span class="appr-kicker">01 — Existing Google Ads accounts</span>
+          <h3>Comprehensive Performance Review</h3>
+          <p>A comprehensive performance review, regardless of current results. I examine campaign structure, budgets, targeting, keywords, search terms, bidding strategies, and conversion tracking to identify what's working and what needs improvement.</p>
+          <span class="appr-label">Areas covered</span>
+          <ul class="appr-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Campaign structure and settings</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Budget allocation and bidding strategies</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Keyword and search term analysis</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Conversion tracking and lead measurement</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Performance gaps and growth opportunities</span></li></ul>
+          <p class="appr-why"><b>Why every account gets reviewed:</b> the goal is to understand the account's current condition before making optimization decisions. Even accounts that are performing well get a review, to find opportunities and prevent inefficiencies.</p>
+        </div>
+        <div class="appr-panel" role="tabpanel" id="panel-new" aria-labelledby="tab-new" hidden>
+          <span class="appr-kicker">02 — New Google Ads campaigns</span>
+          <h3>In-Depth Research and Strategy Development</h3>
+          <p>In-depth business and market research before launch. I study your services, business model, target customers, competitors, keyword demand, search intent, and estimated costs before developing the campaign structure and advertising strategy.</p>
+          <span class="appr-label">Areas covered</span>
+          <ul class="appr-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Business model, services and value proposition</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Market demand and customer search behavior</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Competitor research and advertising analysis</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Keyword research, search intent and estimated CPC</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Campaign architecture and launch strategy</span></li></ul>
+          <p class="appr-why"><b>The objective:</b> understand what the business sells, how it generates revenue, which services are most valuable, who its customers are, and what makes its offering competitive.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="arch">
+        <div class="arch-head">
+          <span class="appr-kicker">Part of every new campaign build</span>
+          <h3>Campaign architecture comes from the research, not a template</h3>
+          <p>There is no one-size-fits-all account structure. How campaigns are split depends on the business, its market and its advertising goals.</p>
+        </div>
+        <div class="arch-grid">
+          <div>
+            <span class="appr-label">Possible campaign segmentation</span>
+            <div class="arch-chips"><span>Brand</span><span>Non-brand</span><span>Competitor</span><span>Local &amp; geographic</span><span class="more">Other types, based on the business and its goals</span></div>
+          </div>
+          <div>
+            <span class="appr-label">Every keyword is evaluated on</span>
+            <ul class="arch-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Search volume and demand</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Search intent and commercial relevance</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Estimated cost-per-click</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Keyword competition</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Geographic relevance</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Potential to attract qualified leads</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Whether it's realistic within your budget</span></li></ul>
+          </div>
+        </div>
+        <p class="arch-foot">The final campaign architecture, ad groups, keyword targeting and budget allocation are built from these findings.</p>
+      </div>
+
+      <div class="appr-close">
+        <p>Research first. Strategy second. <span>Execution with purpose.</span></p>
+        <a href="#contact" class="btn btn-o buzz"><span class="dot"></span>Let's Discuss Your Google Ads</a>
       </div>
     </div>
   </section>
@@ -676,6 +772,13 @@
   document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); burger.setAttribute('aria-expanded', false); }));
 
   // Service buttons pre-fill the "What do you need help with?" field
+  // Approach tabs
+  const apprTabs = document.querySelectorAll('.appr-tabs [role=tab]');
+  apprTabs.forEach((t, i) => {
+    const pick = () => apprTabs.forEach(o => { const on = o === t; o.setAttribute('aria-selected', on); o.tabIndex = on ? 0 : -1; document.getElementById(o.getAttribute('aria-controls')).hidden = !on; });
+    t.addEventListener('click', pick);
+    t.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = apprTabs[(i + (e.key === 'ArrowRight' ? 1 : apprTabs.length - 1)) % apprTabs.length]; n.focus(); n.click(); } });
+  });
   document.querySelectorAll('a[data-service]').forEach(a => a.addEventListener('click', () => {
     const sel = document.getElementById('service');
     [...sel.options].forEach(o => { if (o.text === a.dataset.service) sel.value = o.value; });
