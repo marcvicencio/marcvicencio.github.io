@@ -212,6 +212,14 @@
 
   /* Reviews */
   .rev{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .rev-head{max-width:720px;margin-bottom:36px}
+  .rev-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+  .rcard .who{margin-top:24px}
+  .rcard .who-desc{max-width:none}
+  .vcard .play.soon{cursor:default;position:relative;aspect-ratio:16/9;height:auto}
+  .vcard .play.soon:hover .pi{transform:none}
+  .vcard .play.soon .pi{background:rgba(255,255,255,.1);color:var(--sky);padding-left:0;box-shadow:0 0 0 10px rgba(142,197,255,.08)}
+  @media (max-width:900px){.rev-grid{grid-template-columns:1fr;gap:48px}}
   .vcard{background:#fff;color:var(--ink);border-radius:8px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.25)}
   .vcard .v{position:relative}
   .vcard .v img{width:100%;aspect-ratio:16/9;object-fit:cover}
@@ -645,17 +653,29 @@
 
   <!-- REVIEWS -->
   <section class="dark" id="reviews">
-    <div class="wrap rev">
-      <div class="vcard">
-        <div class="v"><video src="review-avi-triskliving.mp4" preload="none" playsinline aria-label="Video review from Avi, TriskLiving Apartments"></video><button class="play" type="button" aria-label="Play Avi's video review"><span class="pk">Client video review</span><span class="pi" aria-hidden="true">&#9654;</span><b>Watch Avi's review</b><small>Play video</small></button></div>
-        <div class="meta"><b>Client video review</b><span>0:30</span></div>
-      </div>
-      <div>
+    <div class="wrap">
+      <div class="rev-head">
         <span class="eyebrow"><span class="bars"><i></i><i></i><i></i></span>In their own words</span>
-        <h2>Hear it from a client</h2>
-        <p class="lead" style="margin-bottom:24px">Real clients, in their own words, on what it's like working with me.</p>
-        <div class="who"><svg class="clogo" viewBox="0 0 48 48" role="img" aria-label="TriskLiving Apartments logo"><circle cx="24" cy="24" r="23" fill="#fbfcf7"/><circle cx="24" cy="24" r="17" fill="none" stroke="#ca5746" stroke-width="2.4"/><text x="24" y="30.5" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="19" fill="#3f503d">T</text></svg><div><b>Avi</b><span>Co-Owner, TriskLiving Apartments</span></div></div>
-        <p class="who-desc">Avi is one of the people behind TriskLiving Apartments, a New Jersey-based rental business helping people find their next home. He shares a bit about his experience working with me and how our partnership has been going.</p>
+        <h2>Hear it from the people I work with</h2>
+        <p class="lead">Business owners and partners, in their own words, on what it's like working with me.</p>
+      </div>
+      <div class="rev-grid">
+        <article class="rcard">
+          <div class="vcard">
+            <div class="v"><video src="review-avi-triskliving.mp4" preload="none" playsinline aria-label="Video review from Avi, TriskLiving Apartments"></video><button class="play" type="button" aria-label="Play Avi's video review"><span class="pk">Client video review</span><span class="pi" aria-hidden="true">&#9654;</span><b>Watch Avi's review</b><small>Play video</small></button></div>
+            <div class="meta"><b>Client video review</b><span>0:30</span></div>
+          </div>
+          <div class="who"><svg class="clogo" viewBox="0 0 48 48" role="img" aria-label="TriskLiving Apartments logo"><circle cx="24" cy="24" r="23" fill="#fbfcf7"/><circle cx="24" cy="24" r="17" fill="none" stroke="#ca5746" stroke-width="2.4"/><text x="24" y="30.5" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="19" fill="#3f503d">T</text></svg><div><b>Avi</b><span>TriskLiving Apartments</span></div></div>
+          <p class="who-desc">Avi is one of the people behind TriskLiving Apartments, a New Jersey-based rental business helping people find their next home.</p>
+        </article>
+        <article class="rcard">
+          <div class="vcard">
+            <div class="v"><div class="play soon" role="img" aria-label="Andre's video review is coming soon"><span class="pk">Video review</span><span class="pi" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Coming soon</b><small>Andre's review is on the way</small></div></div>
+            <div class="meta"><b>Video review</b><span>Coming soon</span></div>
+          </div>
+          <div class="who"><i>A</i><div><b>Andre</b><span>Saltwater Marketing Agency</span></div></div>
+          <p class="who-desc">Andre is the CEO of Saltwater Marketing, a New Orleans, Louisiana-based digital marketing agency specializing in helping tour operators and charter fishing businesses grow through online advertising and digital marketing.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -774,6 +794,7 @@
   // Video reviews: big play button, and only one video plays at a time
   document.querySelectorAll('.vcard .v').forEach(box => {
     const v = box.querySelector('video'), b = box.querySelector('.play');
+    if (!v || !b) return;
     b.addEventListener('click', () => { v.controls = true; v.play(); });
     v.addEventListener('play', () => {
       box.classList.add('playing');
