@@ -119,8 +119,7 @@ h1,h2,.appr-close p{text-wrap:balance}
 .micro a{color:var(--ink)}
 .hero-photo{grid-column:8/13;align-self:end}
 .frame{position:relative;background:var(--soft)}
-.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.04);transition:filter .8s var(--ease)}
-.hero-photo:hover .frame img{filter:grayscale(0) contrast(1)}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
 .cross{position:absolute;width:14px;height:14px;pointer-events:none}
 .cross::before,.cross::after{content:"";position:absolute;background:var(--cobalt)}
 .cross::before{left:6px;top:0;width:1px;height:14px}.cross::after{top:6px;left:0;width:14px;height:1px}
@@ -304,8 +303,8 @@ h1,h2,.appr-close p{text-wrap:balance}
 /* ---------- About ---------- */
 .about{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:start}
 .collage{grid-column:1/6;position:sticky;top:120px;padding-bottom:22%}
-.collage .main{width:82%;aspect-ratio:5/6;object-fit:cover;filter:grayscale(1) contrast(1.04)}
-.collage .side{position:absolute;right:0;bottom:0;width:44%;aspect-ratio:5/7;object-fit:cover;border:8px solid #fff;filter:grayscale(1) contrast(1.04)}
+.collage .main{width:82%;aspect-ratio:5/6;object-fit:cover}
+.collage .side{position:absolute;right:0;bottom:0;width:44%;aspect-ratio:5/7;object-fit:cover;border:8px solid #fff}
 .collage img{transition:filter .8s var(--ease)}
 .collage:hover img{filter:none}
 .pin{position:absolute;left:0;bottom:calc(22% - 48px);font:500 .72rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
